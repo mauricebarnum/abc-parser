@@ -19,6 +19,14 @@
 //! optimized-build monomorphization and code generation tractable. Token-level
 //! music and field parsers remain unboxed so dynamic dispatch stays outside the
 //! hottest character-by-character paths.
+//!
+//! Line-level parsers (the physical field line, the structured field values it
+//! shares with inline fields, and the music-line sequence) are also boxed.
+//! Without these boundaries, the drop glue for the document-level boxed types
+//! spells out the entire grammar in its symbol name (about 2.9 MB). That exceeds
+//! the 1 MiB symbol-name limit in Apple's linker, which then aborts with
+//! `Assertion failed: (name.size() <= maxLength)`. These boxes run once per line
+//! or inline field, not once per music token.
 
 #![allow(clippy::redundant_pub_crate)]
 

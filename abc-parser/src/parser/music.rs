@@ -646,6 +646,7 @@ where
         .at_least(1)
         .collect::<Vec<_>>()
         .map(|chunks| chunks.into_iter().flatten().collect())
+        .boxed()
 }
 
 /// Builds a validating parser for one semantic music-code element.
