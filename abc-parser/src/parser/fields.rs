@@ -465,6 +465,7 @@ where
             FieldValue::Reference,
         ),
     ))
+    .boxed()
 }
 
 /// Parses a `+:` continuation of the preceding information field.
@@ -555,7 +556,7 @@ where
     ));
     let textual_instruction = textual_instruction_field_parser::<I>();
     let textual = textual_field_parser();
-    choice((structured, textual_instruction, textual))
+    choice((structured, textual_instruction, textual)).boxed()
 }
 
 /// Parses an `I:` instruction field value as text, recording `I:linebreak` directives.
