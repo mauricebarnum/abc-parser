@@ -54,6 +54,10 @@ clippy *args:
 deny *args:
     cargo deny check {{ args }}
 
+# Check `abc-parser` for SemVer violations and unbumped public API additions.
+semver base="origin/main" *args:
+    python3 scripts/check_semver.py "{{ base }}" {{ args }}
+
 # Run every check CI performs.
 check: fmt-check clippy test-all deny
 

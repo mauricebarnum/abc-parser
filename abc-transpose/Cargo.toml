@@ -1,6 +1,6 @@
 [package]
 name = "abc-transpose"
-version = "0.1.0"
+version.workspace = true
 publish = false
 description = "Transposes every tune in an ABC file"
 edition = "2024"
@@ -12,7 +12,7 @@ name = "abc-transpose"
 path = "src/main.rs"
 
 [dependencies]
-abc-parser = { path = "../abc-parser", version = "0.1.0" }
+abc-parser.workspace = true
 clap.workspace = true
 
 [lints]

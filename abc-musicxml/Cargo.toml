@@ -1,6 +1,6 @@
 [package]
 name = "abc-musicxml"
-version = "0.1.0"
+version.workspace = true
 publish = false
 description = "Converts ABC 2.1 music notation to MusicXML 4.0 with optional source provenance annotations"
 edition = "2024"
@@ -33,7 +33,7 @@ name = "version_flag"
 required-features = ["cli"]
 
 [dependencies]
-abc-parser = { path = "../abc-parser", version = "0.1.0" }
+abc-parser.workspace = true
 clap = { workspace = true, optional = true }
 rayon = { version = "1.12.0", optional = true }
 zip = { version = "9.5.1", default-features = false, features = ["deflate-flate2-zlib-rs"], optional = true }

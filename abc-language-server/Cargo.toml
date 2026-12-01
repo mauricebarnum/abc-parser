@@ -1,6 +1,6 @@
 [package]
 name = "abc-language-server"
-version = "0.1.0"
+version.workspace = true
 publish = false
 description = "Language Server Protocol support for ABC music notation"
 edition = "2024"
@@ -16,7 +16,7 @@ name = "abc-language-server"
 path = "src/main.rs"
 
 [dependencies]
-abc-parser = { path = "../abc-parser", version = "0.1.0" }
+abc-parser.workspace = true
 clap.workspace = true
 serde = { version = "1", default-features = false, features = ["derive", "std"] }
 serde_json = { version = "1", default-features = false, features = ["std"] }

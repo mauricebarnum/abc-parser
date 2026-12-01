@@ -15,9 +15,26 @@
 - Add examples for complex functionality
 - Follow the Rust API [guidelines](https://rust-lang.github.io/api-guidelines/) where practical, document deviations with motivation
 - Prefer to select [blessed](https://blessed.rs/crates) crates when choosing dependencies
-- Public API stability: this crate is not yet published; breaking changes to
-  the public API are acceptable while the design stabilizes. Note deliberate
-  breaks in commit messages.
+- Public API stability & versioning: follow Cargo SemVer conventions for
+  `abc-parser`, keeping `[workspace.package].version`,
+  `[workspace.dependencies].abc-parser.version` in `Cargo.toml`,
+  `Cargo.lock`, and the root `VERSION` file in lockstep:
+  - Breaking changes to `abc-parser`'s public API must bump the workspace
+    version by one breaking step relative to the base branch (`0.x.y` ->
+    `0.(x+1).0` or `1.0.0` while pre-1.0; `X.y.z` -> `(X+1).0.0` at 1.0+).
+    Multiple breaking changes on one feature branch require only one bump
+    relative to the base branch (breaking subsumes additions). Note
+    deliberate breaking changes in commit messages.
+  - Non-breaking public API additions to `abc-parser` must bump the
+    workspace version by one additive step relative to the base branch
+    (`0.x.y` -> `0.x.(y+1)` or `1.0.0` while pre-1.0; `X.y.z` ->
+    `X.(y+1).0` at 1.0+).
+  - Bug fixes and internal changes without public API changes do not
+    require a version bump (optional `+1` patch allowed).
+  - Verify with `just semver`.
+- Always require explicit user confirmation before committing any change
+  that requires a package version update (both breaking and API-addition
+  bumps).
 
 # Protected documentation
 

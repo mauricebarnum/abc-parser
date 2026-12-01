@@ -1,6 +1,6 @@
 [package]
 name = "abc-lint"
-version = "0.1.0"
+version.workspace = true
 publish = false
 description = "Validates ABC 2.1 input and optionally emits deterministic fixes"
 edition = "2024"
@@ -12,7 +12,7 @@ name = "abc-lint"
 path = "src/main.rs"
 
 [dependencies]
-abc-parser = { path = "../abc-parser", version = "0.1.0" }
+abc-parser.workspace = true
 clap.workspace = true
 
 [lints]
