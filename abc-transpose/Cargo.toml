@@ -5,7 +5,7 @@ publish = false
 description = "Transposes every tune in an ABC file"
 edition = "2024"
 license = "Apache-2.0"
-rust-version = "1.95"
+rust-version.workspace = true
 
 [[bin]]
 name = "abc-transpose"

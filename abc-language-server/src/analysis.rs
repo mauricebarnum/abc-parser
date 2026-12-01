@@ -1062,10 +1062,8 @@ fn collect_element_duration<'a>(
                 }
             }
         }
-        MusicElement::Rest(_) => {
-            if elem_text.len() > 1 {
-                found.push((elem_range.start + 1..elem_range.end, &elem_text[1..]));
-            }
+        MusicElement::Rest(_) if elem_text.len() > 1 => {
+            found.push((elem_range.start + 1..elem_range.end, &elem_text[1..]));
         }
         MusicElement::Chord(_) => {
             collect_chord_durations(&elem_range, elem_text, found);

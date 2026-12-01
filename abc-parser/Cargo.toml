@@ -5,7 +5,7 @@ publish = false
 description = "A recovering, source-spanned parser for ABC music notation 2.1"
 edition = "2024"
 license = "Apache-2.0"
-rust-version = "1.95"
+rust-version.workspace = true
 
 [dependencies]
 chumsky = { version = "0.14.0", default-features = false, features = ["std"] }

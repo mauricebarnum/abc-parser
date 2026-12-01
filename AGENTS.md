@@ -1,6 +1,9 @@
 # Implementation choices
 
 - Target Rust edition 2024
+- When updating the workspace MSRV (`[workspace.package].rust-version` in
+  `Cargo.toml`), also update the minimum supported Rust version in
+  `README.md` in the same commit.
 - Use [chumksy](https://docs.rs/chumsky/latest/chumsky/) to implement the core parser
 - Treat the checked-in `abc_standard_v2.1.txt` as the normative source for
   ABC grammar, validation, and syntax diagnostics. Read `abc_standard_v2.1.txt`
