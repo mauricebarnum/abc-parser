@@ -5,7 +5,7 @@ publish = false
 description = "Language Server Protocol support for ABC music notation"
 edition = "2024"
 license = "Apache-2.0"
-rust-version = "1.95"
+rust-version.workspace = true
 
 [lib]
 name = "abc_language_server"

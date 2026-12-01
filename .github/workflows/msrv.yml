@@ -1,0 +1,70 @@
+name: MSRV
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+env:
+  CARGO_BUILD_WARNINGS: deny
+
+jobs:
+  msrv:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+
+      - name: Read workspace MSRV
+        id: msrv
+        run: |
+          cargo metadata --no-deps --format-version=1 | python3 -c '
+          import json
+          import sys
+
+          metadata = json.load(sys.stdin)
+          member_ids = set(metadata["workspace_members"])
+          versions = {
+              pkg["name"]: (pkg.get("rust_version") or "").strip()
+              for pkg in metadata["packages"]
+              if pkg["id"] in member_ids
+          }
+          unique = set(versions.values())
+          if len(unique) != 1 or "" in unique:
+              sys.exit(f"Invalid or mismatched rust-version across workspace: {versions}")
+
+          (msrv,) = unique
+          toolchain = f"{msrv}.0" if len(msrv.split(".")) == 2 else msrv
+          print(f"rust-version={msrv}")
+          print(f"toolchain={toolchain}")
+          ' | tee -a "$GITHUB_OUTPUT"
+
+      - name: Install Rust ${{ steps.msrv.outputs.toolchain }}
+        uses: dtolnay/rust-toolchain@df2a88e9fe4098bad09cb42c3dec7187f15861fc # master
+        with:
+          toolchain: ${{ steps.msrv.outputs.toolchain }}
+
+      - name: Set up mold linker
+        uses: rui314/setup-mold@339e96b4ff1f3bd865856ba4cbbe8818a7acb038 # v1
+
+      - name: Install nextest
+        uses: taiki-e/install-action@9ac8eb8524181110c3ce1b7e409e8fee720b6427 # nextest
+
+      - name: Cache dependencies and build artifacts
+        uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2
+
+      - name: Build workspace
+        run: cargo build --locked --workspace --all-targets --all-features
+
+      - name: Run tests
+        run: cargo nextest run --locked --workspace --all-features
+
+      - name: Run documentation tests
+        run: cargo test --locked --doc --workspace --all-features

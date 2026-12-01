@@ -5,7 +5,7 @@ publish = false
 description = "Validates ABC 2.1 input and optionally emits deterministic fixes"
 edition = "2024"
 license = "Apache-2.0"
-rust-version = "1.95"
+rust-version.workspace = true
 
 [[bin]]
 name = "abc-lint"
