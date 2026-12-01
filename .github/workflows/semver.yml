@@ -1,0 +1,79 @@
+name: SemVer
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  semver:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          # Full history is required so cargo-semver-checks can check out the
+          # baseline commit for comparison.
+          fetch-depth: 0
+
+      - name: Verify lockstep workspace version
+        run: |
+          cargo metadata --locked --no-deps --format-version=1 | python3 -c '
+          import json
+          import pathlib
+          import sys
+
+          metadata = json.load(sys.stdin)
+          member_ids = set(metadata["workspace_members"])
+          versions = {
+              pkg["name"]: pkg["version"]
+              for pkg in metadata["packages"]
+              if pkg["id"] in member_ids
+          }
+          versions["VERSION"] = pathlib.Path("VERSION").read_text(encoding="utf-8").strip()
+          unique = set(versions.values())
+          if len(unique) != 1 or "" in unique:
+              sys.exit(f"Workspace versions are out of sync: {versions}")
+
+          (version,) = unique
+          print(f"Workspace version: {version}")
+          '
+
+      - name: Resolve baseline revision
+        id: baseline
+        run: |
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            rev="${{ github.event.pull_request.base.sha }}"
+          elif [ "${{ github.event.before }}" != "0000000000000000000000000000000000000000" ]; then
+            rev="${{ github.event.before }}"
+          else
+            rev=""
+          fi
+          echo "rev=${rev}" | tee -a "$GITHUB_OUTPUT"
+
+      # dtolnay/rust-toolchain installs the minimal profile (rustc, cargo,
+      # rust-std) with no extra components, ensuring rustdoc JSON matches the
+      # latest cargo-semver-checks release.
+      - name: Install Rust
+        if: steps.baseline.outputs.rev != ''
+        uses: dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca # stable
+
+      - name: Install cargo-semver-checks
+        if: steps.baseline.outputs.rev != ''
+        uses: taiki-e/install-action@4f242c041de8261d2b936c0e94907e8db198dff5 # cargo-semver-checks
+
+      # Override .cargo/config.toml's Linux mold linker so mold does not need
+      # to be installed for this lightweight rustdoc check.
+      - name: Check abc-parser SemVer compliance
+        if: steps.baseline.outputs.rev != ''
+        env:
+          CARGO_ENCODED_RUSTFLAGS: ""
+          CARGO_TARGET_X86_64_UNKNOWN_LINUX_GNU_LINKER: cc
+        run: python3 scripts/check_semver.py "${{ steps.baseline.outputs.rev }}"
