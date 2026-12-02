@@ -38,14 +38,14 @@ jobs:
         uses: rui314/setup-mold@339e96b4ff1f3bd865856ba4cbbe8818a7acb038 # v1
 
       - name: Install nextest
-        uses: taiki-e/install-action@9ac8eb8524181110c3ce1b7e409e8fee720b6427 # nextest
+        uses: taiki-e/install-action@6e06ae492485e6fb46d19b2658b80975e90a0b9e # nextest
 
       # cargo-deny evaluates Cargo.lock across all targets regardless of host
       # OS, so running it once on Linux covers macOS too without redundant
       # advisory DB fetches on macOS runners.
       - name: Install cargo-deny
         if: runner.os == 'Linux'
-        uses: taiki-e/install-action@4a39058cbe4cba343b6542e029a11ebc3e723a58 # cargo-deny
+        uses: taiki-e/install-action@f6da25a13783af6ff6b299403b7e00a9f5a68938 # cargo-deny
 
       - name: Cache dependencies and build artifacts
         uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2
