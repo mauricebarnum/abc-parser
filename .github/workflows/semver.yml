@@ -67,7 +67,7 @@ jobs:
 
       - name: Install cargo-semver-checks
         if: steps.baseline.outputs.rev != ''
-        uses: taiki-e/install-action@4f242c041de8261d2b936c0e94907e8db198dff5 # cargo-semver-checks
+        uses: taiki-e/install-action@35a8e0a169ef3cf800e9a857554882415fbdb9ac # cargo-semver-checks
 
       # Override .cargo/config.toml's Linux mold linker so mold does not need
       # to be installed for this lightweight rustdoc check.
