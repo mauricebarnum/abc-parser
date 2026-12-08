@@ -14,15 +14,7 @@ all-features = true
 [advisories]
 version = 2
 yanked = "deny"
-ignore = [
-    # RUSTSEC-2026-0173: `proc-macro-error2` is unmaintained (not vulnerable);
-    # only reachable through the optional `doc-mermaid` rustdoc feature via
-    # `aquamarine`. No fix is available: `aquamarine` 0.6.0 is its latest
-    # release and has no drop-in mermaid alternative, so this is ignored until
-    # one exists. Drop when the `doc-mermaid` feature is removed or
-    # `aquamarine` stops needing it.
-    { id = "RUSTSEC-2026-0173", reason = "unmaintained, doc-only optional dependency" },
-]
+ignore = []
 
 # Software licenses of every crate in the graph.
 # Seeded from the licenses actually in use (see `cargo deny list`).
