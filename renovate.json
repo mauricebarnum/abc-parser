@@ -1,27 +1,43 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
-    "config:recommended",
-    "helpers:pinGitHubActionDigests",
-    ":maintainLockFilesWeekly"
+    "config:best-practices",
+    ":combinePatchMinorReleases"
   ],
+  "enabledManagers": ["cargo", "github-actions"],
+
+  "minimumReleaseAge": "7 days",
+  "minimumReleaseAgePackageManagerSync": true,
+
+  "vulnerabilityAlerts": {
+    "enabled": true
+  },
+
+  "ignorePresets": [
+    "security:minimumReleaseAgeNpm",
+    ":pinDevDependencies"
+  ],
+
   "packageRules": [
     {
-      "groupName": "minor and patch updates",
-      "matchUpdateTypes": [
-        "minor",
-        "patch"
-      ]
+      "description": "Group GitHub Actions updates into one monthly pull request",
+      "groupName": "GitHub Actions",
+      "matchManagers": ["github-actions"],
+      "schedule": ["* * 1 * *"]
     },
     {
-      "groupName": "GitHub Actions",
-      "matchManagers": [
-        "github-actions"
-      ],
-      "schedule": [
-        "* * 1 * *"
-      ],
-      "minimumReleaseAge": "7 days"
+      "description": "Use lock file maintenance for non-breaking Cargo updates",
+      "matchManagers": ["cargo"],
+      "matchUpdateTypes": ["major", "minor", "patch"],
+      "matchIsBreaking": false,
+      "enabled": false
+    },
+    {
+      "description": "Raise breaking Cargo updates once a month",
+      "matchManagers": ["cargo"],
+      "matchUpdateTypes": ["major", "minor", "patch"],
+      "matchIsBreaking": true,
+      "schedule": ["* * 1 * *"]
     }
   ]
 }
