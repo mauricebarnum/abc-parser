@@ -58,6 +58,10 @@ deny *args:
 semver base="origin/main" *args:
     python3 scripts/check_semver.py "{{ base }}" {{ args }}
 
+# Compare release-build `abc-lint` and `abc-musicxml` corpus outputs against a base rev.
+corpus-diff base="origin/main" *args:
+    python3 scripts/compare_corpus.py "{{ base }}" {{ args }}
+
 # Run every check CI performs.
 check: fmt-check clippy test-all deny
 
