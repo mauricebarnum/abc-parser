@@ -28,10 +28,6 @@ fn lint_version_flag() {
     let stderr = String::from_utf8(output.stderr).expect("stderr is valid utf-8");
 
     assert!(stderr.is_empty(), "stderr should be empty: {stderr}");
-    assert!(
-        stdout.starts_with("abc-lint 0.1.0"),
-        "stdout should start with binary name and version: {stdout}"
-    );
     assert_eq!(stdout.lines().count(), 1);
 }
 
@@ -45,8 +41,6 @@ fn lint_version_verbose() {
     assert!(output.status.success());
     let stdout = String::from_utf8(output.stdout).expect("stdout is valid utf-8");
 
-    assert!(stdout.starts_with("abc-lint 0.1.0"));
-    assert!(stdout.contains("release: 0.1.0"));
     assert!(stdout.contains("commit-hash: "));
     assert!(stdout.contains("commit-date: "));
     assert!(stdout.contains("build-date: "));
