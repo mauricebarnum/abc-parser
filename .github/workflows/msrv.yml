@@ -52,14 +52,14 @@ jobs:
           ' | tee -a "$GITHUB_OUTPUT"
 
       - name: Install Rust ${{ steps.msrv.outputs.toolchain }}
-        uses: dtolnay/rust-toolchain@df2a88e9fe4098bad09cb42c3dec7187f15861fc # master
+        uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # master
         with:
           toolchain: ${{ steps.msrv.outputs.toolchain }}
 
       # .cargo/config.toml configures mold for Linux targets only.
       - name: Set up mold linker
         if: runner.os == 'Linux'
-        uses: rui314/setup-mold@339e96b4ff1f3bd865856ba4cbbe8818a7acb038 # v1
+        uses: rui314/setup-mold@994fdadcbca47d3bda98b229de2e82f050bd4bdf # v1
 
       - name: Install nextest
         uses: taiki-e/install-action@6e06ae492485e6fb46d19b2658b80975e90a0b9e # nextest
