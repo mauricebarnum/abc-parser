@@ -5,6 +5,7 @@ members = [
     "abc-musicxml",
     "abc-parser",
     "abc-transpose",
+    "corpus-harness",
 ]
 resolver = "3"
 
