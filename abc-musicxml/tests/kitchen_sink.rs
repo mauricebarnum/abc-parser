@@ -14,18 +14,17 @@
 
 //! End-to-end verification and schema validation suite for `abc-musicxml`.
 //!
-//! Validates generated `MusicXML` documents against the normative W3C `MusicXML` 4.0
-//! XSD schema (`musicxml-4/schema/musicxml.xsd` and `opus.xsd`) via `xmllint` when
-//! available in the test environment, and performs comprehensive in-Rust structural
-//! XML child-element ordering, hierarchy, and semantic assertions across all
-//! annotation levels.
+//! Validates generated `MusicXML` documents against the vendored W3C `MusicXML` 4.0
+//! XSD schemas (`testdata/schemas/musicxml-4/musicxml.xsd` and `opus.xsd`) via
+//! `oxixml-schema`, and performs comprehensive structural XML child-element
+//! ordering, hierarchy, and semantic assertions across all annotation levels.
+
+#[path = "common/xsd.rs"]
+mod xsd;
 
 use std::fs;
-use std::path::Path;
 use std::process::Command;
 use std::process::Output;
-use std::sync::atomic::AtomicU64;
-use std::sync::atomic::Ordering;
 
 use abc_musicxml::AnnotationLevel;
 use abc_musicxml::MusicXmlOptions;
@@ -36,18 +35,6 @@ use abc_parser::SimpleSpan;
 use abc_parser::parse;
 
 const KITCHEN_SINK_PATH: &str = concat!(env!("CARGO_MANIFEST_DIR"), "/../test_kitchen_sink.abc");
-const CATALOG_PATH: &str = concat!(
-    env!("CARGO_MANIFEST_DIR"),
-    "/../musicxml-4/schema/catalog.xml"
-);
-const MUSICXML_SCHEMA_PATH: &str = concat!(
-    env!("CARGO_MANIFEST_DIR"),
-    "/../musicxml-4/schema/musicxml.xsd"
-);
-const OPUS_SCHEMA_PATH: &str =
-    concat!(env!("CARGO_MANIFEST_DIR"), "/../musicxml-4/schema/opus.xsd");
-
-static TEST_COUNTER: AtomicU64 = AtomicU64::new(1);
 
 #[derive(Debug)]
 struct XmlNode {
@@ -300,49 +287,6 @@ fn assert_no_illegal_hyphens_in_comments(xml: &str) {
     }
 }
 
-fn validate_with_xmllint(schema_path: &str, xml_content: &str) {
-    let xmllint_available = Command::new("xmllint")
-        .arg("--version")
-        .output()
-        .is_ok_and(|out| out.status.success());
-
-    if !xmllint_available {
-        eprintln!("xmllint not available; skipping external XSD validation");
-        return;
-    }
-
-    if !Path::new(schema_path).exists() || !Path::new(CATALOG_PATH).exists() {
-        eprintln!("Schema or catalog not found; skipping external XSD validation");
-        return;
-    }
-
-    let count = TEST_COUNTER.fetch_add(1, Ordering::Relaxed);
-    let temp_path = std::env::temp_dir().join(format!(
-        "abc-musicxml-val-{}-{count}.xml",
-        std::process::id()
-    ));
-    fs::write(&temp_path, xml_content).expect("writing temporary validation file");
-
-    let output = Command::new("xmllint")
-        .env("XML_CATALOG_FILES", CATALOG_PATH)
-        .arg("--noout")
-        .arg("--schema")
-        .arg(schema_path)
-        .arg(&temp_path)
-        .output()
-        .expect("xmllint execution failed");
-
-    fs::remove_file(&temp_path).ok();
-
-    assert!(
-        output.status.success(),
-        "xmllint validation failed against {}:\nstdout:\n{}\nstderr:\n{}",
-        schema_path,
-        String::from_utf8_lossy(&output.stdout),
-        String::from_utf8_lossy(&output.stderr)
-    );
-}
-
 fn parse_abc_doc(source: &str) -> OwnedDocument<SimpleSpan<usize>> {
     let parsed = parse(source);
     let doc = parsed.output.expect("document produced");
@@ -376,7 +320,7 @@ fn converts_kitchen_sink_tune_1_all_annotation_levels() {
         let output = tune_to_musicxml(tune, &document.header, Some(&source), &options)
             .expect("tune 1 lowering should succeed");
 
-        validate_with_xmllint(MUSICXML_SCHEMA_PATH, &output.xml);
+        xsd::assert_valid_musicxml(&output.xml);
         assert_strict_element_ordering(&output.xml);
         assert_no_illegal_hyphens_in_comments(&output.xml);
 
@@ -459,7 +403,7 @@ fn converts_kitchen_sink_tune_2_all_annotation_levels() {
         let output = tune_to_musicxml(tune, &document.header, Some(&source), &options)
             .expect("tune 2 lowering should succeed");
 
-        validate_with_xmllint(MUSICXML_SCHEMA_PATH, &output.xml);
+        xsd::assert_valid_musicxml(&output.xml);
         assert_strict_element_ordering(&output.xml);
         assert_no_illegal_hyphens_in_comments(&output.xml);
 
@@ -598,7 +542,7 @@ fn batch_out_dir_validates_opus_and_tune_schemas() {
     let opus_path = dir.join("opus.xml");
     assert!(opus_path.exists(), "opus.xml should be generated");
     let opus_xml = fs::read_to_string(&opus_path).expect("reading opus.xml");
-    validate_with_xmllint(OPUS_SCHEMA_PATH, &opus_xml);
+    xsd::assert_valid_opus(&opus_xml);
     assert_no_illegal_hyphens_in_comments(&opus_xml);
     assert!(
         opus_xml.contains("<opus version=\"4.0\" xmlns:xlink=\"http://www.w3.org/1999/xlink\">")
@@ -610,14 +554,14 @@ fn batch_out_dir_validates_opus_and_tune_schemas() {
     assert!(tune1_path.exists());
     let tune1_xml = fs::read_to_string(&tune1_path).expect("reading test_kitchen_sink-1.musicxml");
     assert!(tune1_xml.contains("<movement-number>1</movement-number>"));
-    validate_with_xmllint(MUSICXML_SCHEMA_PATH, &tune1_xml);
+    xsd::assert_valid_musicxml(&tune1_xml);
     assert_strict_element_ordering(&tune1_xml);
 
     let tune2_path = dir.join("test_kitchen_sink-2.musicxml");
     assert!(tune2_path.exists());
     let tune2_xml = fs::read_to_string(&tune2_path).expect("reading test_kitchen_sink-2.musicxml");
     assert!(tune2_xml.contains("<movement-number>2</movement-number>"));
-    validate_with_xmllint(MUSICXML_SCHEMA_PATH, &tune2_xml);
+    xsd::assert_valid_musicxml(&tune2_xml);
     assert_strict_element_ordering(&tune2_xml);
 
     fs::remove_dir_all(&dir).ok();
@@ -635,7 +579,7 @@ fn modal_keys_bagpipe_and_microtones_schema_validation() {
             let output = tune_to_musicxml(tune, &document.header, Some(abc_src), &options)
                 .expect("lowering should succeed");
 
-            validate_with_xmllint(MUSICXML_SCHEMA_PATH, &output.xml);
+            xsd::assert_valid_musicxml(&output.xml);
             assert_strict_element_ordering(&output.xml);
             assert_no_illegal_hyphens_in_comments(&output.xml);
         }
@@ -654,7 +598,7 @@ fn multi_measure_rests_and_clef_variations_schema_validation() {
     let output = tune_to_musicxml(tune, &document.header, Some(abc_src), &options)
         .expect("lowering should succeed");
 
-    validate_with_xmllint(MUSICXML_SCHEMA_PATH, &output.xml);
+    xsd::assert_valid_musicxml(&output.xml);
     assert_strict_element_ordering(&output.xml);
     assert_no_illegal_hyphens_in_comments(&output.xml);
 
@@ -666,4 +610,27 @@ fn multi_measure_rests_and_clef_variations_schema_validation() {
             .contains("<clef-octave-change>1</clef-octave-change>")
     );
     assert!(output.xml.contains("<multiple-rest>4</multiple-rest>"));
+}
+
+#[test]
+fn xsd_validator_rejects_invalid_musicxml() {
+    let invalid = r#"<?xml version="1.0" encoding="UTF-8"?>
+<score-partwise version="4.0">
+  <part-list>
+    <score-part id="P1"><part-name>Test</part-name></score-part>
+  </part-list>
+  <part id="P1">
+    <measure number="1">
+      <note>
+        <not-a-valid-musicxml-element/>
+      </note>
+    </measure>
+  </part>
+</score-partwise>"#;
+    let err = xsd::check_musicxml(invalid)
+        .expect_err("invalid MusicXML element must be rejected by musicxml.xsd");
+    assert!(
+        err.contains("XSD validation against musicxml.xsd failed"),
+        "{err}"
+    );
 }

@@ -1,0 +1,5 @@
+# Ignore list for `abc-musicxml` corpus invariant tests.
+#
+# Each non-empty, non-comment line matches either a corpus file's path
+# relative to `testdata/corpus/` (using `/` separators) or its file name.
+# Override via `ABC_CORPUS_IGNORE_FILE` or disable via `ABC_CORPUS_NO_IGNORE=1`.

@@ -19,61 +19,23 @@
 //! - Layout line breaks, page breaks, and typesetting comments
 //! - Unpitched percussion notation mapping
 
+#[path = "common/xsd.rs"]
+mod xsd;
+
+#[cfg(feature = "mxl")]
 use std::fs;
 #[cfg(feature = "mxl")]
 use std::io::Read as _;
-use std::path::Path;
+#[cfg(feature = "mxl")]
 use std::process::Command;
-use std::sync::atomic::AtomicU64;
-use std::sync::atomic::Ordering;
 
 use abc_musicxml::MusicXmlOptions;
 use abc_musicxml::tune_to_musicxml;
 use abc_parser::IntoOwnedAst;
 use abc_parser::parse;
 
-static TEST_COUNTER: AtomicU64 = AtomicU64::new(1);
-
-const MUSICXML_SCHEMA_PATH: &str = concat!(
-    env!("CARGO_MANIFEST_DIR"),
-    "/../musicxml-4/schema/musicxml.xsd"
-);
-const CATALOG_PATH: &str = concat!(
-    env!("CARGO_MANIFEST_DIR"),
-    "/../musicxml-4/schema/catalog.xml"
-);
-
 fn validate_xml(xml: &str) {
-    let xmllint_available = Command::new("xmllint")
-        .arg("--version")
-        .output()
-        .is_ok_and(|out| out.status.success());
-    if !xmllint_available || !Path::new(MUSICXML_SCHEMA_PATH).exists() {
-        return;
-    }
-
-    let uid = TEST_COUNTER.fetch_add(1, Ordering::Relaxed);
-    let temp_path =
-        std::env::temp_dir().join(format!("phase3-val-{}-{}.xml", std::process::id(), uid));
-    fs::write(&temp_path, xml).expect("write temp validation file");
-
-    let output = Command::new("xmllint")
-        .env("XML_CATALOG_FILES", CATALOG_PATH)
-        .arg("--noout")
-        .arg("--schema")
-        .arg(MUSICXML_SCHEMA_PATH)
-        .arg(&temp_path)
-        .output()
-        .expect("xmllint execution");
-
-    fs::remove_file(&temp_path).ok();
-
-    assert!(
-        output.status.success(),
-        "xmllint validation failed:\nstdout:\n{}\nstderr:\n{}",
-        String::from_utf8_lossy(&output.stdout),
-        String::from_utf8_lossy(&output.stderr)
-    );
+    xsd::assert_valid_musicxml(xml);
 }
 
 #[test]
@@ -271,6 +233,7 @@ fn compressed_mxl_cli_export_and_extraction() {
         .unwrap();
     assert!(container_content.contains("full-path=\"score.musicxml\""));
     assert!(container_content.contains("media-type=\"application/vnd.recordare.musicxml+xml\""));
+    xsd::assert_valid_container(&container_content);
     drop(container_file);
 
     // 2. Verify score.musicxml extraction and content
