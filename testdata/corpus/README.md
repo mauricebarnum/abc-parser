@@ -9,5 +9,6 @@ non-`.abc` files such as `README.md`.
 - `local/` — Small locally authored fixture files (`invalid_syntax.abc`,
   `valid_simple.abc`, `warnings_showcase.abc`).
 
-Per-crate corpus configuration lives inside each crate's test directory (for
-example, `abc-parser/tests/corpus/`).
+Per-crate expected outputs and ignore lists live inside each crate's test
+directory (for example, `abc-parser/tests/corpus/` and
+`abc-lint/tests/corpus/`).
