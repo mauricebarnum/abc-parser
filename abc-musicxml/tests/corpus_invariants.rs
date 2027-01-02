@@ -54,6 +54,71 @@ const EXPECTED_DIR: &str = "expected";
 const CURATED_GOLDENS: &[(&str, u32, &str)] = &[
     ("local/valid_simple.abc", 1, "local_valid_simple"),
     ("local/warnings_showcase.abc", 1, "local_warnings_showcase"),
+    (
+        "nottingham_database/ashover.abc",
+        3,
+        "nottingham_ashover_x3_black_boy",
+    ),
+    (
+        "nottingham_database/ashover.abc",
+        9,
+        "nottingham_ashover_x9_chaco_waltz",
+    ),
+    (
+        "nottingham_database/ashover.abc",
+        28,
+        "nottingham_ashover_x28_one_more_dance",
+    ),
+    (
+        "nottingham_database/hpps.abc",
+        5,
+        "nottingham_hpps_x5_blue_bell_polka",
+    ),
+    (
+        "nottingham_database/jigs.abc",
+        71,
+        "nottingham_jigs_x71_debbies_jig",
+    ),
+    (
+        "nottingham_database/jigs.abc",
+        111,
+        "nottingham_jigs_x111_goat_on_the_hill",
+    ),
+    (
+        "nottingham_database/morris.abc",
+        2,
+        "nottingham_morris_x2_abram_circle",
+    ),
+    (
+        "nottingham_database/playford.abc",
+        12,
+        "nottingham_playford_x12_rufty_tufty",
+    ),
+    (
+        "nottingham_database/reelsA-C.abc",
+        71,
+        "nottingham_reels_ac_x71_ocarolans_concerto",
+    ),
+    (
+        "nottingham_database/reelsD-G.abc",
+        80,
+        "nottingham_reels_dg_x80_green_meadow",
+    ),
+    (
+        "nottingham_database/slip.abc",
+        3,
+        "nottingham_slip_x3_gingerhogs_no2",
+    ),
+    (
+        "nottingham_database/waltzes.abc",
+        1,
+        "nottingham_waltzes_x1_alnwick_castle",
+    ),
+    (
+        "nottingham_database/xmas.abc",
+        1,
+        "nottingham_xmas_x1_boars_head",
+    ),
 ];
 
 /// Removes Level 1 (`<!-- <source_name>:... -->`) and Level 2 (`<!-- @... -->`)

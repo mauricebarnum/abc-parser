@@ -118,3 +118,10 @@ clean:
 # Update dependencies within the semver ranges in Cargo.toml.
 update:
     cargo update
+
+# Download and extract the Nottingham Music Database into testdata/corpus.
+update-nottingham:
+    python3 scripts/update_nottingham.py
+
+# Update all external datasets stored under testdata/.
+update-testdata: update-nottingham
