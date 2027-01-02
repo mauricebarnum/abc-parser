@@ -42,11 +42,15 @@ cargo nextest run --all-features
 A [`Justfile`](Justfile) provides standard workspace recipes:
 
 ```sh
-just test       # Run complete test suite with nextest
-just clippy     # Run strict workspace clippy checks
-just fmt-check  # Verify nightly code formatting
-just install    # Install all workspace binaries
+just test        # Run complete test suite with nextest (including corpus)
+just quick-test  # Run nextest suite, skipping corpus integration tests
+just clippy      # Run strict workspace clippy checks
+just fmt-check   # Verify nightly code formatting
+just install     # Install all workspace binaries
 ```
+
+See [Corpus testing](#corpus-testing) for running, filtering, diffing, or
+adding inputs to the corpus test suites.
 
 ## Workspace organization
 
@@ -206,3 +210,131 @@ independently discard free text or typeset text while continuing to parse and
 validate it. Field-led blocks are parsed as tunes even without `X:`; a fieldless
 block that looks entirely like music remains free text and produces a non-fatal
 warning in `ParseReport`.
+
+## Corpus testing
+
+Shared `.abc` corpus datasets live under [`testdata/corpus/`](testdata/corpus/README.md)
+(`local/`, `nottingham_database/`, and a deterministic 2% sample of
+`the_session/`). Three integration test suites exercise these inputs via the
+private `corpus-harness` crate:
+
+- `abc-parser::corpus_invariants` — parse recovery, UTF-8/bounds/ordering span
+  invariants, and `ToAbc` round-trip idempotency.
+- `abc-lint::corpus` — per-file diagnostic snapshots
+  ([`abc-lint/tests/corpus/`](abc-lint/tests/corpus/README.md)) and
+  `fix_document` strict ABC 2.1 validity and idempotency.
+- `abc-musicxml::corpus_invariants` — W3C MusicXML 4.0 XSD, semantic, and
+  provenance invariants plus curated golden `.musicxml` snapshots
+  ([`abc-musicxml/tests/corpus/`](abc-musicxml/tests/corpus/README.md)).
+
+### Running corpus tests in different modes
+
+```sh
+# Run the full test suite (including all corpus suites)
+just test
+
+# Skip the corpus integration test binaries for fast iteration
+just quick-test
+just quick-test -p abc-parser
+
+# Run a single crate's corpus suite
+cargo nextest run -p abc-parser --test corpus_invariants
+cargo nextest run -p abc-lint --test corpus
+cargo nextest run -p abc-musicxml --test corpus_invariants
+```
+
+All three corpus suites recognize the following environment variables:
+
+- `ABC_CORPUS_FILTER=<substring>` — run only `.abc` files whose relative path
+  under `testdata/corpus/` contains `<substring>` (for example `local/`,
+  `nottingham_database/`, or a filename). In `abc-musicxml`, this also filters
+  curated golden snapshot stems.
+- `ABC_CORPUS_JOBS=<n>` — override worker thread count (defaults to available
+  CPU parallelism).
+- `ABC_CORPUS_NO_IGNORE=1` — ignore the crate's `tests/corpus/ignore.txt` and
+  include every `.abc` file.
+- `ABC_CORPUS_IGNORE_FILE=<path>` — use an alternate ignore list file (mutually
+  exclusive with `ABC_CORPUS_NO_IGNORE`).
+- `ABC_CORPUS_UPDATE=1` — regenerate checked-in snapshots (`abc-lint` expected
+  logs or `abc-musicxml` curated goldens).
+- `ABC_CORPUS_CHECK_MESSAGES=1` (`abc-lint::corpus` only) — require exact
+  byte-for-byte diagnostic message matching instead of the default structural
+  comparison (`OUTPUT`, diagnostic level, `ErrorKind`, and `span`).
+
+Examples:
+
+```sh
+# Run only local fixtures with 4 worker threads
+ABC_CORPUS_FILTER=local/ ABC_CORPUS_JOBS=4 cargo nextest run -p abc-parser --test corpus_invariants
+
+# Strict message-text comparison for abc-lint
+ABC_CORPUS_CHECK_MESSAGES=1 cargo nextest run -p abc-lint --test corpus
+
+# Run including files listed in ignore.txt
+ABC_CORPUS_NO_IGNORE=1 cargo nextest run -p abc-musicxml --test corpus_invariants
+```
+
+### Comparing release outputs against a base revision
+
+Use `just corpus-diff [base]` (default `origin/main`) to build release binaries
+for `abc-lint` and `abc-musicxml` at both the base revision (in a detached Git
+worktree) and the current working tree, then diff their outputs across
+`testdata/corpus/`:
+
+```sh
+just corpus-diff
+just corpus-diff main --mode lint --filter local/
+just corpus-diff HEAD~1 --mode musicxml --annotate verbose --jobs 4
+```
+
+Pass `--help` (`python3 scripts/compare_corpus.py --help`) to see all options
+(`--mode`, `--corpus-dir`, `--filter`, `--jobs`, `--annotate`,
+`--strict-software`, and `--max-diffs`).
+
+### Updating external datasets
+
+```sh
+just update-testdata            # Refresh Nottingham Music Database
+just update-the-session         # Refresh the checked-in 2% sample of The Session
+just update-the-session-full    # Fetch all ~56k tunes on demand (not for commit)
+```
+
+### Adding new corpus inputs
+
+1. **Add the `.abc` file(s)** under `testdata/corpus/` — use
+   `testdata/corpus/local/` for small hand-crafted fixtures, or a dedicated
+   subdirectory with a `PROVENANCE.<dataset>.md` file and upstream license/notes
+   for external datasets. Non-`.abc` files are ignored by the runners.
+2. **Generate and review `abc-lint` expected logs** — every non-ignored `.abc`
+   input requires a matching `abc-lint/tests/corpus/expected/<relative-path>.log`.
+   Generate it with:
+
+   ```sh
+   ABC_CORPUS_UPDATE=1 ABC_CORPUS_FILTER=<new-file-or-dir> \
+     cargo nextest run -p abc-lint --test corpus corpus_matches_expected_output
+   ```
+
+   Inspect the generated `.log` file(s) to confirm the `OUTPUT`, `ERROR`, and
+   `WARNING` entries are expected before committing.
+3. **Run the corpus suites** to verify `abc-parser` invariants, `abc-lint`
+   snapshots and `--fix` idempotency, and `abc-musicxml` XSD/provenance checks:
+
+   ```sh
+   ABC_CORPUS_FILTER=<new-file-or-dir> cargo nextest run --workspace --all-features -E 'kind(test) & binary(~corpus)'
+   ```
+
+   (Or run `just test` for the full workspace.)
+4. **Optionally add a curated MusicXML golden** — if the new input exercises
+   notable MusicXML output, add `(relative_path, x_ref, snapshot_stem)` to
+   `CURATED_GOLDENS` in `abc-musicxml/tests/corpus_invariants.rs` and generate
+   its snapshot under `abc-musicxml/tests/corpus/expected/`:
+
+   ```sh
+   ABC_CORPUS_UPDATE=1 ABC_CORPUS_FILTER=<snapshot_stem> \
+     cargo nextest run -p abc-musicxml --test corpus_invariants corpus_curated_golden_musicxml
+   ```
+
+5. **Optionally exclude known unsupported inputs per crate** — if a specific
+   input must be skipped by one crate's corpus suite, add its filename or
+   normalized relative path (e.g., `local/example.abc`) to that crate's
+   `tests/corpus/ignore.txt`.
