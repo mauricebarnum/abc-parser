@@ -290,12 +290,7 @@ where
     I::Span: Clone,
 {
     horizontal_space()
-        .then(
-            just('%')
-                .then_ignore(just('%').not())
-                .ignore_then(comment_text())
-                .or_not(),
-        )
+        .then(just('%').ignore_then(comment_text()).or_not())
         .ignored()
 }
 
