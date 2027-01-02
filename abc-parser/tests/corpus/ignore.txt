@@ -1,0 +1,5 @@
+# Files to exclude from abc-parser corpus invariant tests.
+#
+# Blank lines and lines starting with '#' are ignored.
+# - A bare file name (e.g. broken.abc) matches that name in any subdirectory.
+# - A path containing '/' (e.g. local/broken.abc) matches that relative path.
