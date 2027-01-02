@@ -6,7 +6,7 @@ This directory holds the `abc-musicxml`-specific configuration and curated golde
 - `ignore.txt`: optional ignore list (relative paths or file names under
   `testdata/corpus/`).
 - `expected/*.musicxml`: curated MusicXML 4.0 golden snapshots drawn from
-  `testdata/corpus/local/`.
+  `testdata/corpus/local/` and `testdata/corpus/nottingham_database/`.
 
 ## Test Suites
 
@@ -19,7 +19,7 @@ This directory holds the `abc-musicxml`-specific configuration and curated golde
   provenance round-trips, and asserting that stripping provenance comments from
   `Verbose` matches `None` byte-for-byte.
 - `corpus_curated_golden_musicxml`:
-  Compares curated representative tunes from `testdata/corpus/local/`
+  Compares 15 representative tunes from `local/` and `nottingham_database/`
   against checked-in `.musicxml` snapshots in `expected/`, emitting a context
   diff on any mismatch.
 
