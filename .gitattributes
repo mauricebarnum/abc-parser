@@ -1,3 +1,4 @@
-# Corpus inputs may contain CRLF, trailing whitespace, or trailing blank
-# lines that must be preserved byte-for-byte.
+# Corpus inputs and vendored schemas may contain CRLF, trailing
+# whitespace, or trailing blank lines that must be preserved byte-for-byte.
 testdata/corpus/** -whitespace
+testdata/schemas/** -whitespace
