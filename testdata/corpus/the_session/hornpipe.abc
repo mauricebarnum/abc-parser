@@ -1,0 +1,941 @@
+X:55761
+T:Off To California
+R:hornpipe
+M:4/4
+K:Amajor
+|: A2cA BAFE|ABce f2 e2|afaf efec|AcBA FDEF|
+A2cA BAFE|ABce f2 e2|afaf ecAc|1 B2 A2 A2 (3EFG:|2 B2 A2 A2 A2||
+|:e2ae fece|feae f2 e2|ea2f efec|AcBA FDEF|
+A3c BAFE|ABce f2 e2|afaf ecAc |B2 A2 A4:|
+
+X:12241
+T:Friendly Visit, The
+R:hornpipe
+M:4/4
+K:Amajor
+|:(3EFG|(Ac)EG (Ac)ec|(df)Bc (de)fg|agag fedc|BAGF EdcB|
+(Ac)EG (Ac)ec|(df)Bc (de)fg|agae (fd)BG|A2c2 A2:|
+|:u((3efg)|a2(ec) Acea|gbge Bega|gbge (f/g/a) f^d|(e^d)ef e=dcB|
+(Ac)EG (Ac)ec|(df)Bc (de)fg|agae (fd)BG|A2c2 A2:|
+
+X:5305
+T:President Garfield's
+R:hornpipe
+M:4/4
+K:Bmixolydian
+|:AECE AECE|AGAB c_ccd|eBGB eBGB|edef e=dcB|
+AECE AECE|AGAB c_ccd|efgf e=dcB|1 A/B/AGB A=dcB:|2 A/B/AGB A2ag||
+|:f=dAF =DFAf|ecAE CEAe|defe defe|cefe ceag|
+f=dAF =DFAf|ecAE CEAe|^degf e=dcB|1 A/B/AGB A2ag:|2 A/B/AGB A4||
+
+X:29744
+T:Cronin's
+R:hornpipe
+M:4/4
+K:Gmajor
+|:BA|GABd dBde|gage dega|bage dBGA|BAAG AcBA|
+GABd dBde|gage dega|bage dBAB|G2 GF G2:|
+|:fg|add^c d2ga|beed e2ga|bgaf (3gfe dB|BAAG AcBA|
+GABd dBde|gage dega|bage dBAB|G2 GF G2:|
+
+X:54892
+T:Drunken Sailor's, The
+R:hornpipe
+M:4/4
+K:Gdorian
+|:(3DE^F|"Gm"G3 F GABc|dcBA GFDE|"F"F2FE FGAB|"Dm7"cAFA dcBA|
+"Gm"G3 F GABc|dcBA GFDE|"F"F2f2 "Dm7"dcBA|"Gm"B2G2G2:|
+|:GA|"Bb"B2BA Bcde|"F/A"fcAB cAFB|"F"AFcF dFcF|"Dm7"AFcF dcBA|
+"Bb"B2BA Bcde|"F/A"fcAB cAFA|"Gm"G2gf "Dm7"dcBA|"Gm"B2G2G2:|
+|:Bd|"Gm"g3^f ~g2fg|agfe d3 e|"F"fcgc acgc|fcgc agfe|
+"Gm"d2g2~g2^ fg|agfe d2c2|"Dm7"dfeg fdcA|"Gm"B2G2G2:|
+|:GF|"Gm"GBdB GBdB|"F"FcAc FcAc|"Gm"GBdB GBdB|"Dm7"cBAG FGAF|
+"Gm"GBdB GBdB|"F"FAcA FGAc|"Dm7"dfeg fdcA|"Gm"B2G2G2:|
+|:Bd|"Gm"gdgb gdgb|"F"fcfa fcfa|"Gm"gdgb gcgb|"Dm7"fdcA dBcA|
+"Gm"BGBd "F"AFAc|"Gm"BABd "F"c=Bc_e|"Dm7"dfeg fdcA|"Gm"B2G2G2:|
+
+X:13655
+T:Fairy Queen, The
+R:hornpipe
+M:4/4
+K:Dmajor
+|:ec|d2 dc dBAG|FDFA dAFA|GABG E2 ef|gece dcBA|
+d2 dc dBAG|FDFA dAFA|GABG E2 ef|gece d2-:|
+|:dA|dfaf gecA|da^ga baga|fdAF G2 ef|gece gecA|
+dfef gfga|ba^ga baga|fdAF E2 ef|gece d2-:|
+
+X:6861
+T:Fisher's
+R:hornpipe
+M:4/4
+K:Dmajor
+(3ABc|dAFD GBAG|FGEF GBAG|AFDA BGEB|AFDA BABc|
+dA (3FED GBAG|(3FGF EF GBAG|FA (3cBA dBcd|ed{e}dc d2 (3ABc|
+dAFD GBAG|FAFD GBAG|FDDF GEEG|FDDF EDB,c|
+dAFD GBAG|(3FED {G}FD GBBG|ABcA ecAc|ed{e}dc d2 cd|
+ecAc efge|f ~d3 fagf|ecAc efge|(3efe (3dcB A2Ac|
+BGDG BcdB|AFDF ABcA|(3Bcd ef gecd|edce d2 cd|
+ecAc efge|f ~d3 adfd|ecAc efge|(3efe (3dcB A~c3|
+B ~G3 dGBG|AFDF ABcA|(3Bcd cB AGFE|(3DED CE D2 (3ABc|
+dAFD GBAG|FGEF GBAG|AFDF BGEG|AFDF GECE|
+dAFD GBAG|(3FED (3FED GBAG|ABcA {a}gecd|ed{e}dc d2 (3ABc|
+dAFD GBAG|FAFD GBAG|FDDF GEEG|FDDF EDB,c|
+dAFD GBAG|FAFD GBAG|FA (3cBA dBcd|ed{e}dc d2||
+
+X:42813
+T:Fat Cat, The
+C:Tommy Peoples
+R:hornpipe
+M:4/4
+K:Amajor
+|:A,2CE FEcB|AEFA FECE|cBBA F2EC|B,2A,B, CEEC|
+A,2CE FEcB|AEFA FECE|cBBA F2EC|B,A,CB, A,3 B,:|
+|:~C2EC A,CEA|~c2Bc AF Eg|aAfa effe|c2BA F2AF|
+EA,CE EFAB|c2Bc AF E2|aAfa efBA|1 F2EF A4:|2 F2EC A,4||
+
+X:39274
+T:Golden Eagle, The
+R:hornpipe
+M:4/4
+K:Gmajor
+c/B/A|:GBDG BDGB|dgBd gbag|fed^c cAFA|GBAG F/E/D c/B/A|
+GBDG BDGB|dgBd gbag|fed^c cAFA|1 G2 GF G2 c/B/A:|2 G2GF G2 ~b2||
+|:bB^df bagf|e^def gfg^g|aAce agfe|edce d2 ab|
+c'afd cdef|gfga bgag|fed^c cAFA|1 G2 GF G2 ~b2:|2 G2 GF G2||
+
+X:44576
+T:Swan, The
+C:Sean Ryan
+R:hornpipe
+M:4/4
+K:Gmajor
+d dF|:"G"G2B/A/G "G"dGBd|"G"g2fg "Em"egdB|"Am"cEGc "G"BDGB|"D"ADFA "G"dBcA|
+"G"G2B/A/G "G"dGBd|"G"g2fg "Em"egdB|"Am"cEGc "G"BDGB|"D"ADFA "G"G3z:|
+|:"G"gGcg "Am"fGce|"Em"edB/A/G "D"ADF/E/D|"G"GBB/B/B "C"ceag|"Am"f/g/ae^c "A"d2ef|
+"G"gGcg "Am"fGce|"Em"edB/A/G "D"ADF/E/D|"G"GBB/B/B "C"ceag|"D"f/e/dc/B/A "G"GABd:|
+|:"G"~gggf "G"gdBd|"C"cBAG "D"FAdc|"G"BGgf "A"ecag|"Am"f/g/ae^c "A"d2ef|
+"G"gGcg "Am"fGce|"Em"edB/A/G "D"ADF/E/D|"G"GBB/B/B "C"ceag|1 "D"f/e/dc/B/A "G"GABd:|2 "D"f/e/dc/B/A "G"GddF||
+
+X:57364
+T:Cooley's
+C:Paddy O'Brien
+R:hornpipe
+M:4/4
+K:Gmajor
+|:(3def|gG (3GFG EG DC|B,G, B,D GB dg|eA ce dBGA|BAAG A (3def|
+gG ~G2(3GFG EG DC|B,G, B,D GB dg|ecAG FAdc|B2 G2 G2:|
+|:GA|BGBd edBd|g2bg egd2|Bd ge dBGB|BAAG A2dc|
+BG ~G2 E2 cE|~E2 cE D2Bd|gfge dB (3ABc|B2 G2 G2:|
+
+X:14342
+T:Sailor's, The
+R:hornpipe
+M:4/4
+K:Gmajor
+|:g2 G2 G2 dc|Bdgf gbag|a2 A2 A2 AG|FA d2 d2 ef|
+gfed edcB|cBAG GFED|EGFA GBAc|B2 G2 G2:|
+Bdgd Bdgd|e2 c2 c2 ed|^ceae ceae|f2 d2 d2 ef|
+gfed edcB|cBAG GFED|EGFA GBAc|B2 G2 G2:|
+
+X:14423
+T:William Taylor's Table Top
+C:Dave Shepherd
+R:hornpipe
+M:4/4
+K:Aminor
+|:"Am"A2A2A>B c>A|"G"B>c B>A G4|"Am"e>d c>B A>B c>A|"G"B>c B>A G2E2|
+"Am"A2A2A>B c>A|"G"B>c B>A G4|"Am"e>d c>B A>B c>B|A2G2A4:|
+|:"Am"e>c A>ce2e2|"G"d>B G>B d2d2|"G"c>B A>G E>G A>B|"Am"c>B A>G E>G A>c|
+e>c A>ce2e2|"G"d>B G>B d2d2|"Am"c>B A>G E>G A>c|A2G2A4:|
+
+X:1269
+T:Paganini's
+R:hornpipe
+M:4/4
+K:Dmajor
+|:(3FGE|DA (3BAG FdAf|dafd' bagf|egba gfed|(3efd (3cdB (3ABG (3FGE|
+DA (3BAG FdAf|dafd' bagf|ebge dcec|dAfe d2:|
+|:(3abc'|d'2B2 ceac'|b2d2 Adfa|gfba gfed|(3cfe (3dcB A2Bc|
+dAGF ecBA|fdcB gedc|(3ad'c' (3bag (3fba (3gfe|dAfe d2:|
+
+X:47695
+T:Quilty, The
+R:hornpipe
+M:4/4
+K:Amajor
+|:ED|CEAB c2 Bc|dcBA F2ED|CEAB (3cBA GA|fecA B2ED|
+CEAB (3cdc Bc|dcBA F2ED|CEAc BAGB|A2AG A2:|
+|:zB|(3cBA GA FAED|CEAB (3cBA GA|fAec dcBA|FBBA GA (3Bcd|
+cAGA FAED|CEAB (3cBA GA|fAec dcBA|GEFG A2:|
+
+X:2016
+T:Hart's
+R:hornpipe
+M:4/4
+K:Gmajor
+GF|:G2g2 gddB|c2e2 e2fg|dBdB e2e2|AGAB GFED|
+G2g2 gddB|c2e2e2 fg|dBdB cAGF|1 G2B2 G2GF:|2 G2B2 G2 FG||
+|:BGBG G2 d2|ecec A2 e2|dBdB dBAG|FGAB A2G2|
+BGBG G2d2|ecec A2e2|dBdB dBAF|1 G2B2G2 FG:|2 G2B2G2 GF||
+|:GDBD GABG|AFDF AFcA|BGcA d2e2|dgdB B2A2|
+GDBD GABG|AFDF AFcA|BGcA d2e2|dBAB G2GF:|
+
+X:38915
+T:Old Man Quinn
+R:hornpipe
+M:4/4
+K:Dmajor
+AG|:FDFA dfed|cged cAGE|FAdf gfed|c2 A2 A2 AG|
+FDFA dfed|cged cAGE|FdBG FAEA|1 F2 D2 D2 AG:|2 F2 D2 D2 Ad||
+|:fAdf afed|eAce gedc|dcBA Gfed|c2 A2 A2 AG|
+FDFA dfed|cged cAGE|FdBG FAEA|1 F2 D2 D2 Ad:|2 F2 D2 D2 AG||
+|:FGEF DFAd|cdBc Aceg|fdef gfed|c2 A2 A3 d|
+cdBd AdGd|Fdcd BdGd|FdBG fAeA|F2 D2 D2 AG:|
+
+X:2127
+T:Nelson, The
+R:hornpipe
+M:4/4
+K:Gmajor
+|:Bc|dBec BAcA|GFAFG2Bc|dgfg edcB|BAcA GFED|
+dAec AGcA|GFAF Ggec|cBcA GFAF|G2G2G2:|
+|:Bc|egfg edcB|edefg2gf|edcB AGFE|D2D2D2GF|
+EGAF GBdB|cBcB cege|dBec BAGF|G2G2G2:|
+
+X:15595
+T:Stack Of Barley, The
+R:hornpipe
+M:4/4
+K:Amajor
+|:a>g|f2 f>e c2 e>c|B2 B>^A (3Bcd c>B|A2 A>B (3cBA c>e|(3faf B2 B2 c>e|
+f>af>e c>fe>c|B>A (3FGA B>dc>B|A>GA>B c>eB>d|(3cec A2 A2:|
+|:A>B|c>Ac>e (3aba g>a|b>ag>a f2 (3efg|a2 g>a f>ec>e|f>BB>^A B2 g>=a|
+b>ag>b a2 g>f|e>cB>A B>dc>B|A2 A>B c>eB>d|(3cec A2 A2:|
+
+X:50029
+T:Stack Of Barley, The
+R:hornpipe
+M:4/4
+K:Gmajor
+f/ gf | efed BedB | AGEG AcBA | ~G3 A BA (3Bcd | eAAG A2 Bd |
+efed BedB | AGEG AcBA | GAFA GBdc | B2 G2{A}G2 gf |
+efed BedB | (3ABA {c}AG AcBA | ~G3 A BA (3Bcd | eA{c}AG A2 gf |
+efed BedB | AGEG AcBA | ~G3 F GBdA | B2 G2{A}G2 A2 ||
+(3Bcd ef g2fg | afgf edBd | (3gfe fd edBd | eAAG A2fg |
+a3 fg edB |cBAG AcBA | ~G3 F GBdA | BGGF G3 A |
+(3Bcd ef g2 fg | afgf edBd | gefd edBd | eAAG A2 fg |
+~a3 f (3gfe dB |cBAG AcBA | ~G3 F GBdA | B2 G2 G4 |
+
+X:15769
+T:Kildare Fancy, The
+R:hornpipe
+M:4/4
+K:Dmajor
+|:d>B|A>FD>F A>Fd>B|(3ABA F>A f>ed>c|B>dG>B g>ef>d|(3efe(3dcBA2F>G|
+A>FD>F A>Fd>B|A>dF>A f>ed>c|B>AB>d g>ef>d|e>c(3ABcd2:|
+d>e|f>dc>d B>dA>d|F>Ad>e f>dc>d|e>A(3AAAg>ef>d|(3efe(3dcBA2d>e|
+f>dc>d B>dA>d|F>Ad>e f>dc>d|e>Af>A g>ef>d|e>c(3ABcd2:|
+
+X:15900
+T:Hunt, The
+R:hornpipe
+M:4/4
+K:Gmajor
+|:GABG AGEG|c2 ce dcBA|GABG AGED|EAAG A2 BA|
+GABG AGEG|cdec dcBA|GA B/A/G AGED|E<GGF G2 D/E/F:|
+GABc d2 de|=f2 fe f2 ed|e2 ed efge|d2 de d2 cB|
+cBcd edcB|A2 AB (3ABA G2|g2 gf gedB|A2 AB A2 BA|
+GABG AGEG|cdec dcBA|GA B/A/G AGED|E<GGF G2 D/E/F||
+
+X:3072
+T:Uncle Herman's
+R:hornpipe
+M:4/4
+K:Dmajor
+ag|:fdAf ecAd|BDGB ADFA|EDEG (3FGF DF|
+EF^GB Acea|fdAf ecAd|BDGB ADFA|
+EDEG (3FGF DF|1 EDCE D2ag:|2 EDCE D2||
+K:A
+cd|ef ec AB AF|EF GB Ac ea|fd Af ec Ac|
+BA GB A2cd|ea ec AB AF|EF GB Ac ea|
+fd Af ec Ac|BA GB A2cd|ec Ae fd Af|
+ec Ae f[df] [d2f2]|ec Ac (3BcB AF|EF GB A2cd|
+ec Aa fd fa|ec Aa f[df][d2f2]|ec Ac (3BcB AF|EG BG A2z2||
+
+X:3129
+T:Back Of The Haggard, The
+R:hornpipe
+M:4/4
+K:Dmajor
+(3ABc|:df (3fff ec A2|dcdB AF (3DEF|GFGB Afed|cd e2 dc B2|
+dA (3AAA eA (3AAA|fefg af d2|GBAG FAEA|F2D2D2 (3ABc:|
+|:dAFA DAFA|BG (3GGG DG (3GGG|gefd ed (3ddd|
+cd e2 dcBc|Ad (3ddd ce (3eee|df (3fff eg (3ggg|fagf edce|d2 dc d2 (3ABc:|
+
+X:16564
+T:Concertina, The
+R:hornpipe
+M:4/4
+K:Gmajor
+|:D|GABc defa|g2 dc BG G2|FGAB cAdc|BdAG FADA|
+GABc defa|g2 dc BG G2|FGAB cAGF|DGGF G3:|
+(3ABc|d2 d^c d=cBc|defa gedB|c2 cB cAag|fd d2 cAFA|
+dB (3BdB dcBc|defa gedc|(3Bcd gd cAGF|DGGF G3:|
+
+X:50971
+T:Rodney's Glory
+R:hornpipe
+M:4/4
+K:Adorian
+|:ed | "Am"c2 Bc AB cA | "Em"BG EF G2 cd | "FM7"e=f ed "DM7"^cd e^f | "GM"gf ge "E7"d=f ed | 
+"Am"c2 Bc AB cA | "Em7"BG EF G2 ed | "FM"c2 BA "E7"GA B/A/G | "Am"A2 AG A2 :|
+|: B/c/d | "Am"ea ag a3b | "CM"ag ed c2 A2 | "GM"g2 fg ag e^c | "GM7"dc AF "E7"G2 E2 | 
+"Am"AG AB cB cd | "CM"ed e/f/g "DM"a2 ab | ag ed "F#m"^cd ef | "GM"gf ge d=f ed | 
+"Am"c2 Bc AB cA | "Em7"BG EF G2 ed | "FM"c2 BA "GM"GA B/A/G | "Am"A2 AG A2 :|
+
+X:4171
+T:Charlie Mulvihill's
+R:hornpipe
+M:4/4
+K:Gmajor
+|:G3A BAGF|E2cA F2(3DEF|GFGB dedB|AGFG A2Bc|dedc BAGF|
+E2cA F2(3DEF|G2ge dBGB|1 ADFA GDEF:|2 ADFA G2ef||
+|:gBfB eBdc|BGBd gefg|acgc fce^c|(3ded^ce d2ef|
+gBfB eBdc|BGBd gdBG|cBce dBGB|1 ADFA Gdef:|2 ADFA G2(3DEF||
+
+X:16986
+T:Rossinver Braes
+C:Charlie Lennon
+R:hornpipe
+M:4/4
+K:Gmajor
+|:B,(DD)G BGF(G|G)CB,C BCAG|FGAB ceed|=cded BGFG|
+B,(DD)G BGF(G|G)CB,C cBAG|FGAB ceec|1 cAFA GDB,C:|2 cAFA GBdc||
+|:Bded gdb2|degf edBd|c2ac c'cg(c|c)aab fedc|
+Bded gdb2|degf edBd|B(cc)(d d)Bd(c|1 c)AFA GBdc:|2 cAFA GDB,C||
+
+X:44113
+T:Navvie On The Line, The
+R:hornpipe
+M:4/4
+K:Amajor
+(3cd^d|:ea (3ga/g/f edcB|(3ABc EA cc (3Bc/B/A|(3GAB EG (3BEd cB|(3ABc EA cE (3cd^d|
+ea (3ga/g/f edcB|(3ABc EA cc (3Bc/B/A|GBgf edcB|1 Aaec A2 (3cd^d:|2 Aaec AA (3Bc/B/A||
+|:(3GAB E{F}G BdcB|(3ABc EA [ce][ce] (3Bc/B/A|(3{F}GAB E{F}G BdcB|(3ABc EA cE (3{A}cd^d|
+ea (3ga/g/f edcB|(3ABc EA cc (3Bc/B/A|GBgf edcB|1 Aaec AA (3Bc/B/A:|2 Aaec A2 (3 (3cd^d||
+
+X:28174
+T:Blackbird, The
+R:hornpipe
+M:4/4
+K:Dmajor
+|:B3 d A2 A/B/c|dcAG F3 E|D/E/F AF GBAG|1 FDDE DFGA:|2 FDDE DEFG||
+|:Addc d2 ed|efed c3 B|Addc d2 ed|efec defe|
+dcAd B3 c|dcAG F3 E|D/E/F AF GBAG|1 FDDE DEFG:|2 FDDE DFGA||
+
+X:4578
+T:Stranger, The
+R:hornpipe
+M:4/4
+K:Gmajor
+|:dc|B2 BG A2 (3ABc|dc AF G2 FG|AF DD FA GF|DE FG A2 dc|
+B2 BG A2 (3ABc|dc AF G2 FG|AF DD FA GF|D2 D2 D2:|FG||
+Ad de f2 (3efe|dc AF A2 FG|Ad de f2 (3efe|d2 d2 d2 FG|
+Ad de f2 (3efe|dc AF G2 FG|AF DD FA GF|D2 D2 D2 FG|
+Ad de f2 (3efe|dc AF A2 FG|Ad de f2 ed|cd ec de fg|
+af ge (3fed ed|dc AF G2 FG|AF DD FA GF|D2 D2 D2|
+
+X:4608
+T:Wee Rabbit, The
+C:Rosie Mulholland
+R:hornpipe
+M:4/4
+K:Dmajor
+|:A>G|F>D (3DED E>F (3GFE|A>d d>c d>c B>A|F>B B>c d>c B>d|c>A A>^G A2A>=G|
+(3FGA G>F (3EFG F>E|D>F A> B- B>A G>F|A>B c>d e>c B>A|A>d d>c d2:|
+|:d>e|f>d (3ded f>a d'>c'|b2b>a b>a g>f|g2g>f g>f e>d|c2A>^G A2A>=G|
+(3FGA G>F (3EFG F>E|D>F A> B- B>A G>F|A>B c>d e>c B>A|A>d d>c d2:|
+
+X:53029
+T:Few Bob, The
+R:hornpipe
+M:4/4
+K:Gmajor
+|:G>A|B>AB>G E>FG>A|B2 G2 G2 g>f|e3d c>BA>G|E2 A2 A2 G>A|
+B>AB>G E>F G2|B>AB>d e>fg>e|d>cB>A G>AB>A| G2 E2 E2 :|
+|:e>f|g3e d>ef>g|a2 d2 d2 e>f|g3f e>fg>a|b2 a2 a2 g>a|
+b>ga>b a>bg>f|e>de>f g2 f>e|d>cB>A G>AB>A| G2 E2 E2 :|
+
+X:4746
+T:Moon Over Friday Harbor
+R:hornpipe
+M:4/4
+K:Bminor
+|:g|fdBc dBBg|fdBc dGGg|fdBA GABd|ABce g2fe|
+fbbf aggf|efgag2fg|fdBe cAFA|(3GBd ce dBB:|
+|:c|dAeA gffd|ecAE G2Fg|fdBA GABd|ABce g2fe|
+fbbf aggf|eA(3fga g2fg|fdBe cAFA|(3GBd ce dBB:|
+|:c|dBfB gBfB|cada eaca|bgdg aece|fdBc dGGc|
+dBfB gBfd|eA (3efg g2fg|fdBe cAFA|(3GBd ce dBB:|
+
+X:4985
+T:Banks Of Kellswater, The
+R:hornpipe
+M:4/4
+K:Dmajor
+AG|:FD F2 AF A2|dc B2 AF A2|BG E2 E2 FG|AF D2 D2 AG|
+FD F2 AF A2|dc B2 AF A2|Bc d2 e/d/e c2|df d2 d4:|
+fd f2 fd f2|ed e2 ed e2|fd f2 fd f2|ec A2 A2 AG|
+FD F2 AF A2|dc B2 AF A2|Bc d2 e/d/e c2|df d2 d4:|
+
+X:5080
+T:Garden Of Daisies, The
+R:hornpipe
+M:4/4
+K:Dmajor
+fg|:a2 af gbag|fdfa gfec|dcde fdec|dedc AGFG|
+AB=cA d=cAG|FEFG ABcA|dcdf edce|1 d2 dc d4:|2 d2 dc d3 A||
+dcde fdfg|abaf defg|abaf gbag|fefa gfec|dcde fdec|
+dedc A2 fg|abaf gbag|fefa gfec|dcde fdec|dedc AGFG|
+AB=cA d^cAG|FEFG ABcA|d^cdf ed^ce|1 d2 dc d3 A:|2 d2 dc d4||
+
+X:32946
+T:Japanese, The
+R:hornpipe
+M:4/4
+K:Amajor
+cd|:(3efe ^de =de c2|(3BcB AB GBF2|EFGA Bcde|(3gfe ^de c2c=d|
+(3efe ^de =de c2|(3BcB AB GB F2|EFGA Bcde|1 (3gfe dB A2 cd:|2 (3gfe dB A2ea||
+|:c'a c'4 (3eac'|!open!e'2 b4 df|be b2b2 (3dfb|!open!e'2 a4 ea|
+c'a c'4 (3eac'|!open!e'2 b4 ea|gfg2 ge (3dcB|A6 ea||
+c'e (3abc' ec' ec'|e'b ba b2 df|bd f/f/b df bc'|e'a ae a2 ea|
+c'e (3abc' ec' ec'|e'b ba b2 ea|gfg2 ge (3dcB|A6||
+
+X:6274
+T:John Mhosaí McGinley's
+R:hornpipe
+M:4/4
+K:Dmajor
+|:dB|AF~F2 DEFA|dced BAdB|AF~F2 DEFD|G2FG EA,CE|
+AF~F2 DEFA|dced BAdB|AdcB AFGE|D/E/D CE D2:|
+dc|BABc dcdf|b z fa gfgf|ecec BA B/c/d|AFAF EA,CE|
+AF~F2 DEFA|dced BAdB|AdcB AFGE|D/E/D CE D2:|
+
+X:33112
+T:Souvenir, The
+R:hornpipe
+M:4/4
+K:Gmajor
+DC|:B,DED BGDB,|CEGE cGEG|FGAB cAFA|GA (3Bcd gdBG|
+B,DED BGDB,|CEGE cGEG|FGAB cAFA|1 AGFA G2DC:|2 ecAF G2 gf||
+|:ecGc efge|dBGB d^c=cA|FD^CD FAce|(3ded (3BcB (3GBG D2|
+EGce DGBd|=CEGc B,DGB|E2 F2 G2 A2|1 (3BdB (3DEF G2 gf:|2 (3BdB (3DEF G2 G4||
+
+X:6381
+T:Memories
+R:hornpipe
+M:4/4
+K:Dmajor
+F/G/|Adfd BdAF/G/|Afdf e3F/G/|Adfa gGBe/d/|cAgc d3||
+c/d/|eAce dfAe/f/|gAfA e3F/G/|Adfa gGBe/d/|cAgc d3||
+
+X:6439
+T:Coleford Jigge, The
+R:hornpipe
+M:4/4
+K:Dmajor
+|:F2FE DFAc|dAFD E3E|DFAc dcdf|edcB AGFE|
+F2FE DFAc|dAFD E3E|DFAd cdec|1 d4 d3E:|2 d4 d2cB||
+|:Acef gfge|defg a2fa|g2eg f2df|edcB AGFE|
+F2FE DFAc|dAFD E3E|DFAd cdec|1 d4 d2cB:|2 d4 d4||
+
+X:18166
+T:Killeigh, The
+C:John Brady
+R:hornpipe
+M:4/4
+K:Gmajor
+|:(3DEF|G2 A>F G>AB>d|g2 e>g d>GB>d|e>GB>d B>AG>B|(3ABA (3GFE D2 (3DEF|
+G2 A>F G>AB>d|g2 e>g d>GB>d|e>GB>d B>AG>E|G2 (3AGF G2:|
+|:B2|d>GB>d e>GB>d|g2 b>g d>GB>d|c>ec>A B>dB>G|(3ABA (3GFE D2 B|
+d>GB>d e>GB>d|g2 b>g d>GB>d|E>GB>d B>AG>E|G2 (3AGF G2:|
+
+X:18236
+T:Donegal Castle
+R:hornpipe
+M:4/4
+K:Gmajor
+|:D2|G>d (3Bcd g>ba>f|e>cA>G F>dc>A|(3GDG e>G (3FDF d>F|G>g (3c'ba g>e (3fed|
+G2 B>d g2 f>a|e>cA>G F>D (3cBA|(3GDG e>G (3FDF d>F|(3Ggd (3cBA G2:|
+K: Dmaj
+|:A>G|F>Ad>A f>dc>d|B>GB>d g>d (3Bcd|c2 (3def g>ec>e|d2 (3fdB A2 (3GAG|
+[1 F>Ad>A f2 (3dcd|B>G (3Bcd g2 (3dBd|c>de>f g2 (3ece|d>Af>e d>B:|
+[2 (3FAd (3fdA (3FAd (3fdA|(3GBd (3gdB (3GBd (3gdB|(3c^Bc c'>=b a>gf>e|(3ded c>e d2||
+
+X:18319
+T:Plethen Peswar Luf
+R:hornpipe
+M:4/4
+K:Amajor
+|:c>B|(3AAA c>e a>ec>e|(3AAA d>f a>fd>f|(3AAA c>e a>ec>e|(3BBB c>e (3BBB c>e|
+(3AAA c>e a>ec>e|(3AAA d>f a>fd>f|(3efg (3agf e>dc>B|(3Ace (3aec A2:|
+|:c>e|a>ec>e a>ec>e|a>fd>f a>fd>f|a>ec>e a>ec>e|(3BBB c>e (3BBB c>e|
+a>ec>e a>ec>e|a>fd>f a>fd>f|(3efg (3agf e>dc>B|(3Ace (3aec A2:|
+|:c>B|(3AAA c>e (3AAA c>e|(3BBB d>f (3BBB d>f|(3AAA c>e (3AAA c>e|B>e (3ccc (3BBB c>e|
+(3AAA c>e (3AAA c>e|(3BBB d>f (3BBB d>f|(3efg (3agf e>dc>B|(3Ace (3aec A2:|
+|:c>e|(3aee (3cee (3aee (3cee|(3aff (3dff (3aff (3dff|(3aee (3cee (3aee (3cee|(3BBB c>e (3BBB c>e|
+(3aee (3cee (3aee (3cee|(3aff (3dff (3aff (3dff|(3efg (3agf e>dc>B|(3Ace (3aec A2:|
+
+X:7136
+T:Frances Morton's
+C:Fred Morrison
+R:hornpipe
+M:4/4
+K:Dmajor
+|:fe|dfad fadf|aaaf afdf|g2 g2 egcg|gceg cgge|
+dfad faAf|aaaf afdf|e2 ed cBAB|cdeA d2:|
+|:zf|aaaf afdf|afff afdf|g2g2 egdg|gceg cgge|
+aaaf afdf|afff afdf|e2 ed cBAB|cdeA d2:|
+|:zc|cggc egcg|gceg cggc|dfad faAf|gffe eddc|
+cggc egcg|g ceg cgge|f2 e2 edcB|Acec d2:|
+|:(3efg|affa dafa|Aafa dafa|gccg AgcG|egcg Agce|
+[1 affa dafa|A2 fa dafa|(3gfe ed (3cBA (3Bcd|edce dd:|
+[2 (3Abc (3Bcd (3cde (3def|(3efg (3fga gfed|(3cBA (3Bcd efgA|fAeA d4:|
+
+X:7139
+T:O'Donnell's
+R:hornpipe
+M:4/4
+K:Gmajor
+Bc|:(3dcB ge dBed|BGDG ABAG|FGAB cBcg|
+(3agf (3gfe dcBc|(3dcB ge dBed|BGDG ABAG|
+FGAB cdef|1 (3gfg ba g2 Bc:|2 (3gfg ba g2 (3def||
+|:gbag fagf|ef (3gfe fdBd|gbag fagf|
+ef (3gfe fdBd|c2 Ac B2 GB|AGFA GFEc|
+DEFG AB (3cBA|1 (3d^cd ba g2 (3def:|2 (3d^cd ba g4||
+
+X:25512
+T:Jim Coleman's
+C:Jim Coleman
+R:hornpipe
+M:4/4
+K:Gmajor
+|:BA|(3GAG (3FGF E2AG|(3GAG (3FGF E2AG|(3FGF (3EFE D2AG|(3FGF (3EFE D2 Bd|
+edce dcBd|cBAc B2EF|GFGB AFDF|1 E2ED E2:|2 E2ED E2Bd||
+|:e2dc BGE2|e2dc B2Bc|dcdB AFD2|dcdB A2Bd|
+edce dcBd|cBAc B2EF|GFGB AFDF|1 E2ED E2Bd:|2 E2ED E2||
+
+X:18743
+T:O'Beirne's
+R:hornpipe
+M:4/4
+K:Dmajor
+(3ABc|:dcdf ec (3ABc|dBGB AFDF|EGFA GEgf|(3efe (3dcB A2 (3ABc|dcdf edeg|fefg afdc|BdcB (3ABA (3GFE|(3DFA (3dAF D2 (3ABc:|
+|:(3EAA Ac ecAc|edcB Adfa|gfeg fedf|(3efe (3dcB (3ABA (3GFE|DFAF EGBG|FAdf afdc|BdcB (3ABA (3GFE|(3DFA (3dAF D2z2:|
+
+X:7295
+T:Coleman's Farewell To Nicotine
+R:hornpipe
+M:4/4
+K:Bminor
+|:BFBA dBAF|(3BBB AF EDDE|FAAF DFBc|dcde afec|
+(3ddd cd BFDF|BFAF EDDE|FBAF DFBc|dBcd Bffd:|
+|:afec Bffd|cdec Bffd|efec Acec|dBcA (3BBB FB|
+ABAF EDEF|CDEC B,FFD|FBAF DFBc|dBcd Bffd:|
+
+X:7430
+T:Crossgate, The
+R:hornpipe
+M:4/4
+K:Dmajor
+(3ABc|:d>f a>d c>e a>c|B>d g>B A>d f>A|G>B e>G F>A d>F|E>e e>d (3cBA B>c|
+d>f a>d c>e a>c|B>d g>B A>d f>A|G>B e>g (3fed e>c|d2 f2 d2 (3ABc:|
+|:d>f a>b a>f e>d|c>e a>b a>f e>d|B>G (3Bcd g>e (3fed|c2 F2 F3 F|
+G>B d>e d>B G>B|A>c e>f e>c A>c|d>c d>f (3gfe a>g|1 f2 d2 d3 A:|2 f2 d2 d2||
+
+X:8401
+T:Freddy Kimmel's
+R:hornpipe
+M:4/4
+K:Dmajor
+|:AG|FAfe dcBA|GABd gfed|cBAa geBc|(3ded (3cdc (3BcB AG|
+FAfe dcBA|GABd gfed|cBAa geBc|d2f2 d2:|
+|:(3ABc|d2D2 DFAd|B2G2 EFGd|(3cdc (3BcB AGFE|DEFG ABBA|
+d2D2 DFAd|B2G2 E3d|(3cdc (3BcB ABBA|d2f2 d2:|
+|:de|f2de f2de|fdad bdad|(3cBA eA fAeA|cdeg bage|
+f2de f2de|(3fed ad bdad|cdeg bage|d2f2 d2:|
+
+X:20136
+T:Spellan The Fiddler
+R:hornpipe
+M:4/4
+K:Gmajor
+BA|:(3GDG (3BGB (3dBd (3gdg|bgdB cBAG|Fdcd Adcd|fedf ecAF|
+(3GDG (3BGB (3dBd (3gdg|bgdB cBAg|(3fgf df ecAG|1 FA (3DEF G2 BA:|2 FA (3DEF G2 ga||
+bgdB GBdg|fdAG FAdf|a2 ab (3c'ba (3bag|(3agf (3gfe (3ded (3cBA|
+(3GDG (3BGB (3dBd (3gdg|bgdB cBAg|(3fgf df ecAG|1 FA (3DEF G2 z a:|2 FA (3DEF G4||
+
+X:23412
+T:Shanahan's
+R:hornpipe
+M:4/4
+K:Gmajor
+|:(3DEF|~G3A BGBd|~g3a bgdB|A^GAB cBce|(3agf (3gfe (3dcB (3cBA|
+GFGA BGBd|gfga bgdB|A2ed BGAF|G2 GF G2:|
+|:(3ABc|~d3c Bcd2|ecAG FAD2|(3Bcd ef gfge|
+edcB (3ABc dB|~G3A BGBd|~g3a bgdB|A2ed BGAF|G2GF G2:|
+
+X:53852
+T:Kansas City
+R:hornpipe
+M:4/4
+K:Dmajor
+|:"D"F2 ~F2 FEFA|FE D2 D2 FA|"G"AB ~B2 AFDE|FE E2 ~E2 AG|
+"D"F2 ~F2 FEFA|FE D2 D2 FA|df ~f2 "A"a3f|1 gf ~d2 d2 AG:|2 gf~d2 d2dA||
+|:"D"def2 ~a2fa|ab~b2 affa|eff2 affa|"D"fed2 "A"~e2ag|
+"D"efaf gefd|"G"ed~B2 BAAF|"D"ABde faag|1 "D"fe~d2 d2dA:|2 "D"fe~d2 d4||
+
+X:47171
+T:Sault's
+R:hornpipe
+M:4/4
+K:Gmajor
+|:dc|BGBd ~g2 (3agf|gdBG DGAB|cBcd efgf|(3ede (3dcB A2 dc|
+BGBd (3gag (3agf|(3gfg (3agf g2 dc|Bgfg ecAF|1 (3GFG AF G2:|2 (3GFG AF GABc||
+|:dggf g2 bg|dg (3gfg (3efg dg|eaag abag|ea (3aga (3efg dB|
+dggf g2 fg|dg (3gfg (3efg dg|(3bag af (3gfe dc|1 BG AF GABc:|2 BG AF G4||
+
+X:8889
+T:Willow Runnel, The
+C:Ian Luff
+R:hornpipe
+M:4/4
+K:Bminor
+FA|:A2B2 c2dc|cBAc BAFA|A2B2 c2dc|cAFA A2FA:|
+Bcde f2ed|cBAc BFA2|Bcde f2a^g|e2^ge f2fd|
+Bcde f2ed|cBAc BFA2|Bcde f2a^g|fecA B4||
+
+X:9224
+T:Priesthaugh, The
+C:Matt Seattle
+R:hornpipe
+M:4/4
+K:Dmajor
+|:BG|ADDE FGAB|(3=cBA BG EFGB|ADDE FAGB|Ad (3cde d2 de|
+=fedc AddB|(3=cBA BG EFGB|(3AB=c BA (3B^cd AG|(3FGA GF D2:|
+BG|Adfa gfdf|(3gfe fd e=cBG|Adfa gfdg|(3fed ge a2 BG|
+Adfa gfdf|(3gfe fd e=cBG|(3AB=c BA (3B^cd AG|(3FGA GF D2 BG|
+Adfa gfdf|(3gfe fd e=cBG|Adfa gfdg|(3fed ge a2 de|
+=fedc AddB|(3=cBA BG EFGB|(3AB=c BA (3B^cd AG|(3FGA GF D2||
+
+X:31407
+T:Breton Gavotte
+C:Yves Menez
+R:hornpipe
+M:4/4
+K:Aminor
+|:EAAc BA^GA|B/c/dcB AcBG|E2Ac BA^GA|1 B/c/dcB A2 AG:|2 B/c/dcB A3 E||
+ABcd e2ef|fefg e2ec|ABcd ezef|fefg e2ec||
+|:AB/c/dc dec2|BABc d2e2|AB/c/dc dec2|1 BABc A2A E:|2 BABc A3 d||
+|:eafe dfed|cABcd2cd|eafe dfed|1 cABc A2Ad:|2 cABc A2AE||
+
+X:9512
+T:Long Morris
+R:hornpipe
+M:4/4
+K:Gmajor
+g3 a g3 f/e/|de fg a3 f|g2 d2 de dc|B2 G2 G4|
+g3 a g3 f/e/|de fg a3 f|g2 d2 de dc|B2 G2 G2 A/B/ z|
+c3 e e3 d/c/|B2 d2 d3 B|c2 e2 e2 dc|B2 G2 G2 AB|
+c3 e e3 d/c/|B2 d2 d3 f|g2 g2 a2 gf|g4 g4|
+
+X:20204
+T:Ryan's
+R:hornpipe
+M:4/4
+K:Bminor
+|:dC|B4 BAFB|ABde f2 ed|e4 edBd|e4 edBA|
+B4 BAFB|ABde f2 ed|eaag edBG|A6:|
+|:GB|Addc d3 e|fded B3 d|ea^ga edBG|AFAB dBcA|
+B4 BAFB|ABde f2 ed|eaag edBG|A6:|
+
+X:34603
+T:Ryan's
+R:hornpipe
+M:4/4
+K:Bminor
+|:FA|B4 BAFB|ABde f2ed|e3f edBd|e4- efed|
+B4 BAFB|ABde f2ed|eaaf edBG|A6:|
+FA|Bddc d3e|fded B3 e|fded B2dB|AFAB dBcA|
+B4 BAFB|ABde f2ed|eaaf edBG|A6 FA|
+Bddc d3e|fded B3e|fafa edBd|AFAB dBcA|
+B4 BAFB|ABde f2ed|eaaf edBG|A6||
+
+X:33228
+T:Echoing Strings, The
+C:Owen Hackett
+R:hornpipe
+M:4/4
+K:Dmajor
+de|:fAdf Adfd|(3efe ce Acec|d2dB GBdB|AFAd fede|
+fAdf Adfd|(3efe ce Acec|d2dB GBdB|1 Acef d2 de:|2 Acec d2 fg||
+|:a2af Adfd|(3BBB GB AFAd|B2 ed cdef|Beed e=f^fg|
+a2af Adfd|(3BBB GB ABde|fAdf eAce|1 (3ddd ec d2 fg:|2 (3ddd ec dBAF||
+|:D2fa fded|B2(3BBB ABAF|D2fa fded|(3BBB ed efAF|
+D2fa fded|B2(3BBB ABde|fAdf eAce|1 (3ddd ec d2 AF:|2 (3ddd ec d2 de||
+|:f2 (3dBA FAdf|e2 (3cBA EAec|d2dB GBdB|AFAd fede|
+f2 (3dBA FAdf|e2 (3cBA EAec|d2dB GBdB|1 Acec d2 de:|2 Acef d4||
+
+X:11808
+T:Clutha
+R:hornpipe
+M:4/4
+K:Gmajor
+|:G>B|d2 e>^c d>BG>B|d>^ce>c d2 (3def|g>fe>d c>BA>G|F>GA>B A2 A>B|
+c2 d>B c>AF>A|c>Bd>B c2 (3cdc|a>gf>e d>ed>c|1 c2B2B2:|2 B2G2G2||
+|:g>f|(3ege c2 (3ege c2|(3BdB G2 G>BA>G|F>GA>B c>de>f|a>g (3gfe d2 g>f|
+(3ege c2 (3ege c2|(3BdB G2 G>BA>G|F>GA>B c>de>f|g2g2g2:|
+
+X:22792
+T:Far Over The Misty Mountains Cold
+R:hornpipe
+M:4/4
+K:Dmajor
+B2 d2 e3|g2 a2bag2f2#e3|B2 e2 f# f2# g3 a2gf# e3|
+B2B de2e2 g2 a2 g2 f2# ~de3|B2e2 f#f#f# g2 a2 g2 f2# ~de2f3|
+G2 A2 F2 B3 G2 A2 E2 F3|B2 d2 f2# gg2 f#d2 e3|
+
+X:22959
+T:Midnight Dance, The
+R:hornpipe
+M:4/4
+K:Gmajor
+M:2/4
+|:D|G/F/G/A/ G/B/d/B/|A/G/A/B/ A/B/c/B/|A/B/c/d/ e/f/g/e/|d/g/f/e/ d/c/B/A/|
+G/F/G/A/ G/B/d/B/|A/G/A/B/ A/B/c/B/|A/B/c/d/ e/f/g/e/|d/c/B/A/ G H:|
+K: DMaj
+|:B|A/d/c/d/ A/g/f/e/|d/e/f/g/ af|e/f/g/e/ c/A/B/c/|d/f/e/c/ AF|
+A/d/c/d/ A/g/f/e/|d/e/f/g/ af|e/f/g/e/ c/A/B/c/|df d:|
+
+X:25166
+T:Dr. Whittaker's
+R:hornpipe
+M:4/4
+K:Dmajor
+|:F>G|A>df>d c>eg>c|d>fA>d F>Ad>F|G>Be>g F>Ad>f|(3efd (3cdB (3ABG F>G|
+A>df>d c>eg>c|d>fA>d F>Ad>F|G>Be>g f>ed>c|e2 d2 d2:|
+|:c>d|e>de>f g>ec>e|d>cd>e f>dA>F|G>Be>g F>Ad>f|e>cd>B (3ABA G>A|
+F>Ad>A f>dA>F|G>Be>B g>ec>A|c>Ac>e g>ec>A|e2 d>e d2:|
+
+X:55224
+T:Cherokee Shuffle
+R:hornpipe
+M:4/4
+K:Gmajor
+|:DE|"G"G2 GA BABA|GAGE D2 DE|G2 GA BABd|"E#m" e6 ef|
+"C"ga g2 "E#m"eg e2|"G"dedc BAGA|BAGB "D"AGFA| "G"G6 :|
+|:Bd|"C"e^def gage|"G"dedB d2 Bd|"C"e^def gaga|
+"G"b6 Bd|"C"e^def gage|"G"dged BAGA|BAGB AGFG|
+"E#m"E2 EE E2 E^D|"D"DEFG AGFA|"G"G2 GG G2 :|
+
+X:27207
+T:Paddy Carter
+R:hornpipe
+M:4/4
+K:Dmajor
+F>G|A>F A>d f>d A>F|G>F G>B e2 e>d|c>d e/f/g B2 c2|d/f/e d/c/B A2 F>G|
+A>F A>d f>d A>F|G>F G>B e2 e>d|c>d e/f/g B2 c2|d2 d2 d2 f>g|
+a>f b>a f>d A>d|f/e/f g>f B2 B/c/d|c>f a>f b>a g>e|d/c/d e/d/B A2 f>g|
+a>f b>a f>d A>d|f/e/f g>f B2 B/c/d|c>f a>f b>a g/f/e|d2 d2 d2 d>e|
+f/e/d A2 f/e/d A2|g/f/e B2 g/f/e B>d|c>f a>f b>a g>e|d/c/d e/d/B A2 g2|
+f/e/d A2 f/e/d A2|g/f/e B2 g/f/e B>d|c>f a>f b>a g/f/e|d2 d2 d2|
+
+X:32356
+T:A Winter's Morning
+R:hornpipe
+M:4/4
+K:Gmajor
+GA|:BD (3DED B,D (3DED|DEGB (3ABA GA|BD (3DED B,D (3DED|ABGF E2GA|
+BD (3DED B,D (3DED|DEGB (3ABA GA|Bd ~d2 ed ~d2|1 AGED E2GA:|2 AGED E2EG||
+|:A2AB cBcd|ed (3efg edcA|BG~G2 dG ~G2|BG ~G2 BdBG|
+A2AB cBcd|ed (3efg edcA|BG ~G2 dG ~G2|1 (3ABc BG A2 EG:|2 (3ABc BG A2 z||
+
+X:32825
+T:Madam Parisot's
+R:hornpipe
+M:4/4
+K:Dmajor
+|:A2|dcde fefd|efgf e2 af|dcde fefd|edcB A3 A|
+dcde fefd|efgd e2 fg|afdf gedc|d2 f2 d2:|
+cd|edcd Bc A2|fede cd B2|bagf bagf|bagf gfge|
+dcdc defe|fdef gfe2|afdf gecA|d2 f2 d2:|
+
+X:34687
+T:Thane's
+C:James Scott Skinner
+R:hornpipe
+M:4/4
+K:Gminor
+[M:4/4](3D=E^F|G>^FG>B A>^fD>F|G>AB>c d4|e<dc>e d>cB>G|c>BA>G ^F>AD>F|
+G>^FG>B A>^fD>F|G>AB>c d2c>B|e>dc>e d>cB>G|1 A2d2 G2:|2 A2d2 G3||
+|:A|B>AB>c d>^fg>^G|A>^GA>B c>=ef>^F|G>^FG>A B>Gc>B|A>BA>G ^F2D2|
+G>^FG>B A>^fD>F|G>AB>c d2c>B|e>dc>e d>cB>G|1 A2d2 G3:|2 A2d2 G2||
+
+X:34885
+T:Homer Spit, The
+C:Randal Bays
+R:hornpipe
+M:4/4
+K:Dmajor
+|:D3E FEFG|Addc d3e|f3e dedB|=c2 A2 A2 de|
+f3e dedB|=c2 (3ABc dcAG|FD (3EFG AFGE|1 F2 D2 D2 AF:|2 F2 D2D2 fg||
+|:afge d2 fg|afge d2 AG|DEFG A^GAB|=c2 A2 A2 fg|
+afge d2 fg|afge dcAG|FD (3EFG AFGE|1 F2 D2 D2 fg:|2 F2 D2 D2 AF||
+
+X:35943
+T:Ellie Goes West
+C:Brian Finnegan
+R:hornpipe
+M:4/4
+K:Emajor
+EA/B/ ef a>g e3/2 z/|AG eF/G/ FB de|EA/B/ ef a>g e3/2 z/|A>G eF/G/ F3/2-F z/ A/G/|
+EB ef ag b3/2 z/|AA/B/ eF/G/ FB de/e/|e<c BE FB GG/E/|AG/B/ cG/F/ F3/2-F z/ F/E/|
+E2/B2/ e2/f2/ a2/>g2/ e2/e//f//g//a//|b-b/a/ a>g ff/e/ g3/2 z/|EA/B/ ez/f/ ag e3/2 z/|
+AA/B/ ee/f/ f3 z|EA/B/ ef/e/ ag<b z|AB eF/G/ FB de|c z BE FF/B/ GG/E/|AB de/f/ f4|
+z c ag- gg/b/ fe|z A/B/ ag- gg/f/ ff/e/|AB/c/ ag be fz/b/|f>g bd dc a/b/a-|
+a/z/z//A//B//c// a2/g2/ g2/g/f/ f2/f/g/|z2/ A/B/ a2/g2/ g-g//f//e//c// f2/e2/|AB/c/ ag be fz/g/|
+b-b/a/ a-a/g/ f4|ef/g/ gd d2 ce|eA A>G eg gd|d z ce e/fg/ g3/2 z/|
+B/c/c/A/ ag/f/ f/e/e ef/g/|g-g//g//a//b// a> z B/c/c/A/ ag/ z/|f/e/e/ z/ F/G/e/ z/ Fd B2|
+
+X:37962
+T:Cheeky Robin, The
+C:Barry Ruffell
+R:hornpipe
+M:4/4
+K:Gmajor
+D2|:"G"GA/G/ FG "C"EG"G"DG|"Am7"AGBG "D7"cAFD|"G"GA/G/ FG "Em"EG"D"Dd|"G"gdBd "D7"afdc|
+"G"BGcF "Am"AGEG|"D"DFAB/c/ "G"BGdB|gd (3d/e/d/^c/d/ "C"e=c"Am"ag||1 "D"fdcA "G"G2 DE/F/:|2 "D7"fA (3cBA "G"GA/G/ FG||
+|:"D"A2 F/G/A cAFA|"G"GgdB "Am7"cEAG|"D"FG/F/ EF DFAc|"G"BGdB "D"A2 (3def|
+"G"gf/g/ dG Bdgf|"C"ec"Am"ag "Bm7"fgdB|"Em7"c//d//c/B dB "C"Ggec||1 "D"ADBA "G"G2 FG:|2 "D7"BDAD "G"G2||
+
+X:48209
+T:A Fool's Advice
+C:Paddy O'Brien
+R:hornpipe
+M:4/4
+K:Gmajor
+|:DF|GdBG FcAF|G2df gdBd|cBce dcBc|ADFA dcBA|
+GdBG FcAF|G2df gd^cd|ecAG FAdF|AGGF G2:|
+|:Bc|dGBd g2fg|ed^ce d=cBE|AGAB cBce|afge d2Bc|
+dGBd g2fg|edef gd^cd|ecAG FAdF|AGGF G2:|
+
+X:41389
+T:Horse And Jockey, The
+R:hornpipe
+M:4/4
+K:Adorian
+|:ed|cABG A2 ed|cBcA g2fe|dega (3efg dc|B2G2 G2ed|
+cABG EFGB|cBcA a2ag|edce (3gfe dB|c2A2 A2:|
+|:(3efg|agab aged|cdeg bage|dBGB cedc|B2G2G2 (3efg|
+aged gedc|dedB GABd|cBcd edcB|c2A2 A2:|
+
+X:44063
+T:Off The Cuff
+C:Liam O'Sullivan
+R:hornpipe
+M:4/4
+K:Dmajor
+|:fe|(3def ed BAFE|DB,A,B, D2 (3A,B,D|(3EFE (3DEF (3ABd (3efa|ba (3afd eefe|
+dfed BAFE|DB,A,B, DE (3EFA|BA (3ABd (3DEF (3ABd|eddc d2:|
+|:(3EFA|BA (3ABd (3DED (3EFA|BA (3ABd (3eEe fe|dBA_B =BA (3FED|(3EFD B,D EA, (3A,B,D|
+(3EFE DC D2 (3EFA|BAAF A2 (3ABd|(3fga fe dB (3ABd|eddc d2:|
+
+X:44108
+T:Bonny Ship The Diamond, The
+R:hornpipe
+M:4/4
+K:Dmajor
+ee|e2 e2 B2 c2|d3 c B2 ee|e2 e2 B2 c2|d4 z2 ee|
+e2 e2 B2 c2|d3 c B2 G2|A2 B2 AG F2|E4 z2 ee|
+e2 e2 B2 c2|d3 c B2 ee|e2 e2 B2 c2|d4 z2 ee|
+e2 e2 B2 c2|d3 c B2 G2|A2 B2 AG F2|E4 E2 F2|
+G4 F2 F2|E4 B2 c2|e4 B c3|e4 z2 Bc|
+e2 B2 d3 c|B2 E2 F2 D2|E2 E2 F2 D2|E4 z4|
+
+X:45709
+T:Unbuttoned
+R:hornpipe
+M:4/4
+K:Dmajor
+|:D>EF>G A<dA>G|A<dA>G A<dA>D|D>EF>G A<dA>G|(3FGA (3GFE D>EC>A,|
+D>EF>G A<dA>G|A<dA>d (3efg f2|(3efe d2 c2 (3efe|[M: 2/4] (3dcA (3GFE:|
+M: 4/4
+|:D>ff>a g>ef>a|g>ef>a g>ec/e/c|D2 f>a g>ea>g|e>dd>e c>AG>E|
+D>ff>a g>ef>a|g>eA>c e/e/ee>f|g>ba>g f>de>d|c2 (3efe (3dcA (3GFE:|
+
+X:48938
+T:Arthur Gillies
+C:Iain M. Morrison
+R:hornpipe
+M:4/4
+K:Dmajor
+|:fABd edde|f2af edde|fA A/A/A edde|faaf e2a2|
+fABd edde|f2af edde|B2dA BAAB|effe d4:|
+|:f2af e2fA|B2dA BAAB|dABd edde|fAaf e4|
+f2af e2fA|B2dA BAAB|d2ed BAAB|effe d4:|
+|:B4 BddA|B2dA BAAB|ddde f2de|f2af e4|
+B4 BddA|B2dA BAAB|d2ed BAAB|effe d4:|
+|:a/a/a af eddf|fABd BAAf|a/a/a af edde|fAaf e3f|
+a/a/a af eddf|aABd BAAB|d2ed BAAB|effe d4:|
+
+X:52729
+T:St. Stephen's Day
+C:Paddy O'Brien
+R:hornpipe
+M:4/4
+K:Gmixolydian
+|:dc|(3BcB G^F GABc|dG (3Bcd gdBG|AFFE FGAB|cF (3ABc (3fed (3cBA|
+(3BcB G^F GABc|dGBd [d2g2]ag|(3fed (3cBA (3dcB (3AG^F|DA,G^F [G,2G2]:|
+|:Bc|dgge (3dcB ge|(3dcB GB DG (3Bcd|cffd (3cBA fd|cfag (3fed (3cBA|
+[1 dgge (3dcB ge|dg (3^fga [B2g2]ag|(3=fed (3cBA dcA^F|D2G^F G2:|
+[2 (3BcB G^F GABc|dG (3Bcd [d2g2]ag|(3=fed (3cBA (3dcB (3AG^F|[A,2D2c2]G^F [G,2G2]||
+
+X:54605
+T:New Year's Gift, The
+R:hornpipe
+M:4/4
+K:Amajor
+|:cd|e2 e^d eaga|faga fedc|Bdfe dcBA|GAFG E2 cd|
+e2 e^d eaga|faga fedc| Bcdf eEFG|A/B/c/d/ ecA2:|
+|:BA|GABc edBG|ABcd ecAc|cBdc e^dfe|gfaf ecdf|
+e2 e^d eaga|faga fedc|Bcdf eEFG|A/B/c/d/ ec A2:|
+
+X:55553
+T:Ashley's Flag
+R:hornpipe
+M:4/4
+K:Gmajor
+|:Bc|"G"d2 BA "C"cAGF|"G"G2 GF G2 D2|"C"E2 G2 "G"D2 G2|"Am"ABcA "D7"GFED|
+"G"d2 BA "C"cAGF|"G"G2 g2 g2 ef|"Em"gfed "A7"fed^c|"D"d2 d2 d2:|
+|: Bc|"G"dcBA Gfed|"Am"c2 A2 A2 B2|"D7"cBAG Fedc|"G"B2 G2 G2 D2|
+"C"E2 g2 "D"D2 f2|"C"C2 e2 "G"B,2 d2|"Am"cBAG "D7"DGAc|"G"B2 G2 G2 :|
+
+X:58419
+T:Barnard Castle
+C:Tommy Murray
+R:hornpipe
+M:4/4
+K:Dmajor
+|:"D"F2A>FD2F>G | A>dc>d f>dA>F | "Em"G2B>GE2E>F |"A" G>Be>d c>BA>G |
+"D"F2A>FD2F>G | A>dc>d f>dA>F | "Em"G>Be>d "A"c>gf>e |1 "D"d2f2d2A2 :|2 "D"d2f2d2f>g ||
+|:(3(aba) ^g>a b>af>d | "G"c>BB>^AB2e>d |"A7" c>Ac>e a>gf>e |"D" (3(ded) c>BA2f>g | 
+(3(aba) ^g>a b>af>d |"G" c>BB>^AB2e>d |"A7"c>Ac>e a>gf>e |1 "D" d2f2d2f>g :|2 "D"d2f2d4 ||
+
+X:58569
+T:Marie Hogan's
+C:Cuan Gilmore
+R:hornpipe
+M:4/4
+K:Fmajor
+^FG^G|:A~c dc=Bd|cBAG F2EF|GCFC ECDB,|~CB, C^FG^G|A~c dc=Bd|cBAG F2GA|B~f A~f E~f|F4:|
+GA|:B~d B~e|c~e c~f|d~f dgg^f|g^fga g^FG^G|A~c dc=Bd|cBAG F2GA|B~f A~f E~f|F4:|

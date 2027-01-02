@@ -1,0 +1,18 @@
+# The Session data
+
+CSV and JSON files of data from [The Session](https://thesession.org/):
+
+* [tunes](https://thesession.org/tunes/),
+* [sessions](https://thesession.org/sessions/),
+* [events](https://thesession.org/events/),
+* [recordings](https://thesession.org/recordings/),
+* [sets of tunes](https://thesession.org/tunes/sets),
+* aliases of tune names,
+* popularity of tunes.
+* popularity of tune settings.
+
+I'll try to update the files once a week.
+
+If anyone wants to convert the data to other formats, feel free to fork the project and send me a pull request.
+
+If this data is useful to you, please [donate money to the upkeep of The Session](https://thesession.org/donate).
