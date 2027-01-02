@@ -31,6 +31,10 @@ build-release *args:
 test *args:
     cargo nextest run {{ cargo_flags }} {{ args }}
 
+# Run unit and integration tests with Nextest, skipping corpus suites.
+quick-test *args:
+    cargo nextest run {{ cargo_flags }} -E 'not (kind(test) & binary(~corpus))' {{ args }}
+
 # Run documentation tests, which Nextest does not support.
 test-doc *args:
     cargo test --doc {{ cargo_flags }} {{ args }}
