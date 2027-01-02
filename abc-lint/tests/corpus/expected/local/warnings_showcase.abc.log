@@ -1,0 +1,7 @@
+FILE local/warnings_showcase.abc
+OUTPUT present
+WARNING FreeTextOutsideTune 0..26 "free text block is not part of any tune"
+WARNING InvalidFieldOrder 38..57 "T: field should appear before M: field in the recommended tune-header order"
+WARNING DeprecatedSyntax 68..75 "deprecated +name+ decoration will be rewritten as !name!"
+WARNING InvalidMusic 80..81 "bar duration is 2 beats, expected 4 beats under the effective meter"
+WARNING InvalidMusic 86..87 "bar duration is 1 1/2 beats, expected 4 beats under the effective meter"

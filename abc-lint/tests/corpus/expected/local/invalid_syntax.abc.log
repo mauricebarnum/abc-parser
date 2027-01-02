@@ -1,0 +1,3 @@
+FILE local/invalid_syntax.abc
+OUTPUT present
+ERROR InvalidMusic 25..26 "found 'p' expected 'n' while parsing M: meter (C, C|, none, or a fraction such as 6/8)"
