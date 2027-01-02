@@ -123,5 +123,13 @@ update:
 update-nottingham:
     python3 scripts/update_nottingham.py
 
+# Download and convert a deterministic 2% sample of The Session json/tunes.json. Not included in `update-testdata`.
+update-the-session ref="main" *args:
+    python3 scripts/update_the_session.py --ref "{{ ref }}" {{ args }}
+
+# Download and convert all tunes from The Session json/tunes.json. Not included in `update-testdata`.
+update-the-session-full ref="main":
+    python3 scripts/update_the_session.py --ref "{{ ref }}" --full
+
 # Update all external datasets stored under testdata/.
 update-testdata: update-nottingham

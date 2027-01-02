@@ -1,0 +1,930 @@
+X:35631
+T:Cobbler's, The
+R:polka
+M:2/4
+K:Bminor
+Bc|:dB bB|de f>e|dB bB|c/B/A ed/e/|
+dB bB|de f>e|de f/e/d|1 B2 B>c:|2 B2 B2||
+|:fe/f/ ba|fe f>e|dB bB|c/B/A ed/e/|
+fe/f/ ba|fe f>e|de f/e/d|1 B2 B2:|2 B2 B>c||
+
+X:52633
+T:Denis Murphy's
+R:polka
+M:2/4
+K:Dmajor
+|:f/g/f/e/ d>B|AD FA|GE BE|A>G FD|
+f/g/f/e/ d>B|AD FA| GE e>f|1 ed d>e :|2 ed d>B ||
+|:Af f/e/f|Bg g/f/g|Af f>d|e/f/e/d/ BA|
+Af f/e/f|Bg g>a|ba gd|1 ed d>B:|2 ed d2||
+
+X:56009
+T:John Ryan's
+R:polka
+M:2/4
+K:Dmajor
+dd B/c/d/B/|AF AF|dd B/c/d/B/|AF ED|
+dd B/c/d/B/|AF Ad/e/|fd ec|d2 AB/c/|
+dd B/c/d/B/|AF AF|dd B/c/d/B/|AF ED|
+dd B/c/d/B/|AF Ad/e/|fd ec|d2|
+|:de|fd de/f/|gf ed|fd Ad|fa a2|
+fd de/f/|gf ed|fd ec|d2:|
+
+X:45268
+T:Glenside, The
+R:polka
+M:2/4
+K:Edorian
+|:B2 BA|FA DA|B2 BA|Bd ed|
+B2 BA|FA DE|F/E/D AF|E2 E2:|
+|:Be ef|ed BA|Be ef|ed Bc|
+dc dB|AF DE|F/E/D AF|E2 E2:|
+
+X:29458
+T:Green Cottage, The
+R:polka
+M:2/4
+K:Edorian
+B>A|:GE ED|B,E E>F|GF ED|GA B/d/B/A/|
+GE ED|B,E E2|B>A GF|1 E2 B>A:|2 E3 A||
+|:Be ef|ed BA|Be df|e3f|
+g2 f2|ed BA|BE E/F/G/A/|1 B3 A:|2 B4||
+
+X:697
+T:Peat-Fire Flame, The
+R:polka
+M:2/4
+K:Dminor
+df cd/c/|AG A2|A4-|A4||
+D>E FE|DC A2|AG GF/G/|AG GA|
+D>E FE|DC AA/G/|FD EC|D2 D2||
+F>G Af/e/|dc2A|AG GF/G/|AG GA|
+F>G Af/e/|dc A>G|FD EC|D2 D2||
+
+X:33578
+T:Tralee Gaol
+R:polka
+M:2/4
+K:Edorian
+|:BE EF/A/|BA FA|BE E/G/F/E/|DE FA|
+BE EF/A/|BA FA|A/F/A/B/ dF|E2 E2:|
+|:ee ed/e/|fe dB|A/F/A/B/ de|fe dB|
+ee ed/e/|fe dB|A/F/A/B/ dF|E2 E2:|
+
+X:34705
+T:Riding On A Load Of Hay
+R:polka
+M:2/4
+K:Edorian
+|:E>F GA|Be ef/e/|dB AG|FD DG/F/|
+E>F GA|Be ef/e/|dB AF|1 E2 EG/F/:|2 E2 E>f||
+ge fd|eB B>c|dB AG|FD D>f|
+ge fd|eB B>c|dB AF|E2 E>f|
+ge fd|eB B>c|dB AG|FD DF|
+E/F/G F/G/A|G/A/B e>f|ge af|ee/e/ e2||
+
+X:24113
+T:Tolka, The
+C:Dónal Lunny
+R:polka
+M:2/4
+K:Aminor
+|:A>B cg|de cA|B/c/B/A/ GB|AB GA|
+A>B cg|de cA|B/c/B/A/ GB|BA A2:|
+|:d>e fa|ga fd|g/e/d/c/ Bd/c/|B/A/G B/A/G|
+A>B cg|de cA|B/c/B/A/ GB|BA A2:|
+
+X:15003
+T:As I Roved Out
+R:polka
+M:2/4
+K:Edorian
+|B B/B/ E>E|F/G/F/E/ D>D|E E<G A|B A3|B B/B/ E>E|F/G/F/E/ D>D|E E<G A|BA3|
+Be ed/e/|f>e d>B|d d d D|FA d>c|BB Ez|F/G/F/E/ Dz|dd F/G/F/E/|F E/D/ E2||
+
+X:24661
+T:Din Tarrant's
+R:polka
+M:2/4
+K:Bminor
+B/c/|dB fB|dB fe/d/|c/B/A/c/ eA|cA ce|
+fb ba|fb ba|fa fe/d/|c/B/A B>c|
+dB fB|dB fe/d/|c/B/A/c/ e/c/A/B/|c/B/A/c/ ec/e/|
+fb ba|fb ba|fa fe/d/|c/B/A B2||
+|:a>f df|A/B/c/d/ e2|g/f/e/d/ cA|Bc df|
+a>f df|A/B/c/d/ e2|g/f/e/d/ cA|1 Bc df:|2 Bc d>c||
+
+X:9465
+T:Hermit From Killarney, The
+R:polka
+M:2/4
+K:Adorian
+|:AB/A/ GE|cd e/f/e/d/|cA GE|G2 EG|
+AB/A/ GE|cd e/f/e/d/|cA BG|1 A2 AE:|2 A2 Ad||
+ea a/b/a/g/|ed e/f/e/d/|^cd e(f|g2) fg|
+ea a/b/a/g/|ed e/f/e/d/|cA BG|A2 Ad|
+ea a/b/a/g/|ed e/f/e/d/|A/B/^c/d/ e(f|g2) fg|
+af ge|fd e/f/e/d/|cA BG|A2 AE||
+
+X:47259
+T:I'll Tell Me Ma
+R:polka
+M:2/4
+K:Gmajor
+D|"G"DG B>B|cB B>c|"D"BA A>B|"G"AG G2|
+DG B>B|cB B>c|"D"BA A>B|"G"AG G2|
+"D"dd dB|"C"cc cA|"D"BB BG|"G"AF E<D|
+"D"dd dB|"C"cc c2|"G"BB/c/ "D"BA|"G "AG G2|
+
+X:2454
+T:Roundabout, The
+C:Dave Hennessy
+R:polka
+M:2/4
+K:Dmajor
+|:A|de fg|ab/a/ fa|ga/g/ fe|df A2|
+de fg|ab/a/ fa|ga/g/ fe|d2 d:|
+|:f|e>e fe|df Af|e>e fe|dB BA|
+e>e fe|df Af|ga/g/ fe|d2 d:|
+
+X:46994
+T:She Said She Couldn't Dance
+R:polka
+M:2/4
+K:Gmajor
+dB GA|B2 A/B/c|dB GA|BA Bc|
+dB GA|B2- Bc|de dB|AG Bc|
+dB GA|B2 d2-|dB GA|BA Bc|
+dB GA|B2 Bc|de dB|AG B(3d/e/f/||
+|:g2 ge|f2- f(3d/e/f/|g2 g>e|{f}d2 d>f|
+g2 ge|fg fe|de dB|1 AG B(3d/e/f/:|2 AG Bc||
+
+X:22499
+T:Many A Wild Night
+R:polka
+M:2/4
+K:Gmajor
+|:B/c/|dg gf/e/|dB BA/B/|ce ed/c/|BG G/A/B/c/|
+dg gf/e/|dB BA/B/|ce ed|G2 G:|
+|:B/A/|GD/G/ Bd|cA A/B/A/G/|FD/F/ Ac|BG G/c/B/A/|
+GD/G/ Bd|cA AG|Fe ed|G2 G:|
+
+X:43559
+T:Knocknaboul, The
+R:polka
+M:2/4
+K:Gmajor
+|:GB B/c/B/A/|GB BA|FA AB/A/|FA [D2G,2]|
+GB BA|GB [fd]e|fB cA|1 [G2 G,2] G/A/G/D/:|2 [G2 G,2] GB/d/||
+|:g>a gd|ga a/b/a/g/|fd [fd]d|fg af|
+g2 ~g2|gb a/b/a/g/|fB cA|1 G2 [G G,]B/d/:|2 G2 (3B/c/B/ A||
+~B2 Bc|d(3c/d/c/ A>G|F(3G/F/E/ FG|AB c/B/A|
+B(3c/B/A/ Bc|d(3c/d/c/ Ag|fB cA|G2 (3B/c/B/A|
+B>A Bc|d>c AG|~F>E FG|AB c/B/A|
+B>A Bc|d>c Ag|fB cA|G2 G/A/G/D/||
+
+X:3227
+T:Joe Bane's
+R:polka
+M:2/4
+K:Adorian
+E|:A>A GE|cd e>d|(3cBA BG|AG (3EFG|
+A>A GE|cd e>d|(3cBA BG|1 A2 AE:|2 A2 A2||
+|:ea e>d|ea e>d|^cd ef|g2 f>g|
+ea e>d|ea e>d|(3cBA BG|A2 A2:|
+
+X:37222
+T:Gan Ainm
+R:polka
+M:2/4
+K:Dmajor
+f|{^g}a2 (ab|a2) (af|g2) f2|(edc) e|{^g}a2 (ab|a2) (fa|g2) f2|e4|
+{^g}a2 a (b|a2) af|g2 f2|(edc) e|{^g}a2 (ab|a2) (fa|g2) f2|e4|
+(ec) e (g|f2) f2|(fd) f (g|e2) e2|(ec) e (g|f2) f2|(fd) f (g|e2) e2|
+(ec) e (g|fd) f (g|ec) ef|d3 F|A2 (Ad|A2) (FA|G2) F2|(ED^C) E|
+A2 (Ad|A2) (FA|G2) F2|E4|{^G}A2 A (d|A2) A (F|G2) F2|(ED^C) E|
+{^G}A2 (Ad|A2) (FA|G2) F2|E4|(E^C) E (G|F2) F2|(FD) F (G|E2) E2|
+(E^C) E (G|F2) F2|(FD) F (G|E2) E2|(E^C) E (G|FD) F (G|E^C) EF|d4|
+(B^G) B (d|cA) c (d|B^G) BC|A4|(E^C) E (G|FD) F (G|E^C) EF|D4||
+
+X:33673
+T:Bear Dance, The
+R:polka
+M:2/4
+K:Bminor
+|:fB Bd/e/|fB B>c|dd cd|e2 ag|
+fg/f/ ef/e/|de/d/ c2|B/c/d cd|1 B2 Bf:|2 B2 B2||
+|:B/c/d B/c/d|cA AF|B/c/d B/c/d|e2 ag|
+fg/f/ ef/e/|de/d/ c2|B/c/d cd|1 B2 B2:|2 B2 Bf||
+
+X:46837
+T:Bear Dance, The
+R:polka
+M:2/4
+K:Aminor
+|:eA Ae-|eA AB|cc Bc|dB cd|
+ec dB|c2 Bc/B/|Ac BG|1 AB cd:|2 A2- AB||
+|:A/B/c A/B/c/A/|BG GB|Ac Ac|dB cd|
+ec dB|c2 Bc/B/|Ac BG|1 A2- AB:|2 Ae- ed||
+
+X:24679
+T:John Brosnan's
+R:polka
+M:2/4
+K:Dmajor
+|:G>A Bd|ef g2|ed Bd|ed BA|
+G>A Bd|ef g2|ed BA|1 GD EF:|2 G2 G2||
+|:gf ed|ef g2|ed Bd|ed Bd|
+g>f ed|ef g2|ed BA|1 G2 G2:|2 GD EF||
+
+X:49001
+T:Jenny Lind
+C:Anton Wallerstein
+R:polka
+M:2/4
+K:Dmajor
+|:FA GB|Af f/e/d/c/|Be e/d/c/B/|Ad d>A|
+FA GB|Af f/e/d/c/|Be Bc|1 ed d2:|2 ed d>f||
+K:G
+|:gg e/f/g/e/|dB BA/B/|cA A/B/c/A/|BG GB/d/|
+gg e/f/g/e/|dB BA/B/|cA af|1 g2 g>f:|2 g2g2||
+
+X:4918
+T:Sylvain Barou's
+C:Sylvain Barou
+R:polka
+M:2/4
+K:Bminor
+|:F>B dB|cA BF|E>F Ac|BA FE|
+F>B dB|cA BF|e/f/e/d/ ce/f/|e/d/c e/f/e/d/:|
+|:b>a fa|ge f^g|a>f eA|cd fa|b>a fa|
+ge f2|1 a>f fe|ed B/d/f/a/:|2 f>e e_e|_eB BA||
+
+X:30642
+T:Rambling Sailor, The
+R:polka
+M:2/4
+K:Amajor
+|:A>B ce|ae fe|A>B ce|fc e2|
+AB ce|ae fe|fa/f/ ef|EF A2:|
+|:c>e cB|ce fe|c>d ce|c/B/A B2|
+c>e cB|ce fe|fa/f/ ef|EF A2:|
+
+X:17503
+T:Stack Ryan's
+R:polka
+M:2/4
+K:Dmajor
+|:Ad Bd|Ad Bd|Ad fd|ce ed/B/|
+Ad Bd|Ad Bd|Ad fd|ce d2:|
+Ad de/d/|ce e2|Ad cd|f2 fe/f/|
+gg ff|ee e>f/|ed cd|1 e2 e2:|2 e2 eA||
+|:dc/d/ fe/f/|af de/d/|ce Be|dc BA|
+dc/d/ fe/f/|af de/d/|ce Bc|1 df df:|2 d2 d2||
+|:d>c B/c/d/c/|BB AA|GG FF|1 EE DF/A/:|2 EE D2||
+
+X:24489
+T:Girl I Left Behind Me, The
+R:polka
+M:2/4
+K:Gmajor
+|:B/d/|ed BG|B/A/G EF|G>F GB|d2 dB/d/|
+ed BG|AG EG|F/G/A EF|G2- G:|
+|:A|B/c/d ef|gd BG|B/c/d ef|g2 fg/f/|
+ed BG|B/A/G EG|F/G/A EF|G2 G:|
+
+X:48080
+T:Girl I Left Behind Me, The
+R:polka
+M:2/4
+K:Gmajor
+|:g/f/|ed BG|A/B/A/G/ ED/E/|GG G/A/B/c/|dd Bg/f/|
+ed BG|A/B/A/G/ EE/G/|FA DE/F/|F/G/G/F/ G:|
+|:G/A/|Bd ef|gd BG|B/A/B/d/ e/d/e/f/|ga/g/ fg/f/|
+ed BG|A/B/A/G/ EE/G/|FA DE/F/|F/G/G/F/ G:|
+
+X:5771
+T:Pig Aitin' Nuts In The Woods, The
+R:polka
+M:2/4
+K:Amixolydian
+e>d|:cA A/B/A/G/|EA A>B|ce dB|G2 e>d|
+cA A/B/A/G/|EA A>B|ce dB|1 A2 A>B:|2 A2 A2||
+|:ea a/b/a/g/|ef g>e|dB gB|G2 e>d|
+cA A/B/A/G/|EA A>B|ce dB|1 A2 A>c:|2 A2 A2||
+
+X:5789
+T:Mike Coogan's
+R:polka
+M:2/4
+K:Eminor
+e>d|:BE FD|ED B,A,|B,E EF/E/|D2 e>d|
+BE (3FED|ED B,A,|B,E EF|1 E2 e>d:|2 E2 DE/F/||
+K:G
+G>F G>B|d>e dB|G>F GB/d/|ef/e/ dB/A/|
+G>F G>B|de dB/A/|GE F/E/D|E2 DE/F/|
+G>F G>B|d>e dB/A/|G>F GB/d/|ef/e/ dB/d/|
+ed BG|A/B/G AB|eE F/E/D|E2 e>d||
+
+X:24664
+T:Lovat Scouts, The
+C:James Scott Skinner
+R:polka
+M:2/4
+K:Dmajor
+|:F/E/|DF AD|GB d>B|AF FE/D/|FE EF/E/|
+DF AD|GB dc/B/|Ad/A/ FA/F/|E2 D-:|
+D|dd/e/ dA|BG B/dB/|AF FE/D/|FE EF/A/|
+dd/e/ dA|BG B/dB/|AF GF/E/|D2 D2|
+dd/e/ dA|BG B/dB/|AF FE/D/|FE EF/A/|
+DF AD|GB dc/B/|Ad/A/ FA/F/|ED D||
+
+X:28090
+T:Wiggen
+R:polka
+M:2/4
+K:Dmajor
+|:B/A/|FA dF|A3 B/A/|GB dG|B3 c/B/|
+Ac e3/2f/|gf e3/2d/|1 cA BA|F3 B/A/:|2 cA Bc|d3 B/A/||
+|:F/A/d/A/ F/A/d/A/|F/A/d/A/ F/A/d/A/|G/B/d/B/ G/B/d/B/|G/B/d/B/ G/B/d/B/|
+A/c/e/c/ A/c/e/c/|A/c/e/c/ A/c/e/c/|1 A3/2A/ BA|F3 B/A/:|2 A3/2A/ Bc|d2 de||
+|:f3/2f/ ff|fe dc|B3/2B/ BB|B z "^Hoy!"z2|
+A/c/e/c/ A/c/e/c/|A/c/e/c/ A/c/e/c/|1 A3/2A/ BA|F2 de:|2 A3/2A/ Bc|d3||
+
+X:28439
+T:Oró Sé Do Bheath Abhaile
+R:polka
+M:2/4
+K:Gmajor
+|:A4 A2 GA|B2 A2 G2 E2|G4 G2 G>A|G2 D2 E2 G2|
+A3 A A2 G>A|B2 A2 B2 d2-|d6 d2|e2 B2 d2 B2|A2- A>B A4:|
+e4 e2 de|f2 e2 d2 B2|d3 e d2 d>e|d2 A2 B<d- d2|
+e4 e2- e>d|f2 e2 f<a- a2-|a6- a>a|b2 f2 a2 f2|e2-e>f e4:|
+
+X:19180
+T:Parry Sound, The
+R:polka
+M:2/4
+K:Gmajor
+|:B/c/|db ag|d>c BA|GB df|a2 e2|ec' c'e|f2- fe|
+[1 d/e/d/c/ B_B|B2- B:|2 d/e/d/c/ AF|G2- G||
+|:B/c/|dG BB/c/|dG BA/G/|F/G/A/B/ c/B/A/c/|e/d/^c/e/ dB/c/|
+dG BB/c/|dG BG|F/G/A/B/ c/A/F/A/|G/G/F G:|
+
+X:27959
+T:Sleigh Ride
+R:polka
+M:2/4
+K:Cmajor
+"^<CHORUS:>"
+|.g .g.g|"C" ga "Am" g/e/c|"Dm" de "G" d/c/A|"C" G2- "Am" G2-|"Dm" GA "G" Bd|
+"C" g>a "Am" g/e/d/c/|"Dm" d>e "G" d/c/A|"C" c2- c2-|"C#dim" c.g "G7".g.g|
+"C" ga "Am" g/e/c|"Dm" dd/e/ "G" d/c/A|"C" G2- "Am" G2-|"Dm" GG/A/ "G" B/c/d/e/|
+"C" g>a "Am" g/e/d/c/|"Dm" d>e "G" d/c/A|"F" c- "C" c2- "F" c-|"C" c2 z||
+"^<VERSE:>"
+|^C|"F#m" A^C/D/ AC/D/|"B7" AB ^G2-|"E" ^GA G/E/^C|"C#7" ^F4|
+"F#m" ^F^G F/D/B,/D/|"B7" ^FA ^GB|"E" E4-|E3 B,/C/|
+"Am7" GB,/C/ GB,/C/|"D7" GA ^F2-|"G" ^FG F/D/B,|"Em" E4|
+"Dm" DG D/C/G,|CD/G/ D/C/G,|"G7" CE/G/ cG|C3 z||
+"^<BRIDGE:>"
+|:"Cmaj7".d.d .d.d|.d.d .d.d|"C6" dg zc|B3 G/A/|
+"Em7" .B.B .B.B|.B.B .B.B|"Am7" Be zB|A3 E/F/|
+"C" G/F/E "C7" EG|"F" Fc "Dm" BA|"G" Gf "G7" ed|
+[1 "Am" c3 B/A/|"E" B/A/^G GA|"F#m" Ba "B7" ^g^f|"E" e2 B2|"Dm" gd "G" G2:|
+[2 "Am" c4|"Dm" cg d/c/G|cd/g/ d/c/G|"G" GA/d/ gd|G||
+
+X:8549
+T:Sord Cholmcille
+R:polka
+M:2/4
+K:Dmajor
+|:DF AB/c/|dd c/B/A|A,C E>F|GG F/G/F/E/|
+DF AB/c/|dd c/B/A|A,C E>F|ED D2:|
+|:fA fA|f3 d/f/|eA eA|e3 d/e/|
+fA fA|f2 g/f/e/d/|cA Bc|d/e/d/c/ d2:|
+
+X:8596
+T:Emir's Delight, The
+C:Paddy O'Brien
+R:polka
+M:2/4
+K:Gmajor
+|:Bd d>c|BG G>D|DG Bd|d/c/B/c/ A2|
+Bd d/e/d/c/|Bd g>g|ad fa|g2 g2:|
+g/f/g/a/ ba|gd BG|DG Bd|d/c/B/c/ A2|
+g/f/g/a/ ba|gd Bd|cB/c/ dF|AG G2|
+g/f/g/a/ ba|gd BG|DG Bd|d/c/B/c/ A2|
+BG B>d|cA A>a|ad fa|g2 g2||
+
+X:8808
+T:Loughrea, The
+C:Vincent Broderick
+R:polka
+M:2/4
+K:Gmajor
+|:B/A/|GD G>A|Bd ed|eg/e/ dB|AG EB/A/|
+GD GG/A/|B/c/d ed|e/f/g/e/ dB|AG G:|
+|:A|Bd ed|gd ed|eg/e/ dB|
+[1 AG ED|B/c/d ed|g/a/g/f/ ed|eg/e/ dB|AG G:|
+[2 AG G/F/E/D|GD GG/A/|Bd ed|e/f/g/e/ dB|AF G||
+
+X:19749
+T:Mo Ceol Sibh A Laochra
+R:polka
+M:2/4
+K:Adorian
+|:EA AB|c2 Ac|B{c/B/}A GB|dB GA|
+EA AB|c2 d2|(3efg dB|BA A:|
+d|ea ag|ef ge|dB GB|AG E{G/E/}D|
+ea ag|ef ga|ba gb|a2 ab|
+c'b ag|ef ge|dB gd|BA AG|
+EA AB|c2 d2|(3efg dB|BA A||
+
+X:19905
+T:A Dram At The Wake
+R:polka
+M:2/4
+K:Dmajor
+|:E|F>E DE|FA dB|AF DF|EF/E/ DE|
+FF/E/ D>E|F/G/A d>B|AF EF/E/|D2- D:|
+|:d/e/|f>e dB|Ad Fd|AF dF|E2- Ed/e/|
+[1 f/g/f/e/ dB|AF d>E|Fd Ed|D2- D:|
+[2 ff/e/ dB|A/B/A/F/ D>E|Fd Ed|D2- D||
+
+X:30203
+T:Monvara Bridge
+C:John Walsh
+R:polka
+M:2/4
+K:Gmajor
+|:GB B/c/B/A/|GB B2|A>B cd|ed B/c/B/A/|
+GB B/c/B/A/|GB B2|A>B cA|G2 G2:|
+dg g/a/g/e/|dB B2|A>B cd|ed B>c|
+dg g/a/g/e/|dB B2|A>B ~cA|G2 G2:|
+dg ga/b/|ag g2|e/f/g ed|dB B2|
+dg ga/b/|ag g2|e/f/g ed|1 g2 g/a/g/e/:|2 g2 g/a/g/e/|dB B/c/B/A/||
+
+X:11848
+T:Kangaroo, The
+C:Steve Cooney
+R:polka
+M:2/4
+K:Bminor
+|:B>A Fd|Bc BA|FE/D/ AF|E3 F/A/|
+B>c BA|Fd cd|FA FD|1 B,3 B,:|2 B,3 E||
+ef/e/ dB|Ad fd|gf/e/ dB/f/|e4|
+ef/e/ dB|Ad cd|FA FD|B,3 E|
+ef/e/ dB|Ad fa|b3 c'|ba f/e/d|
+ef/e/ dB|Ad cd|FA FD|B,3 z||
+
+X:10059
+T:Walter Bulwer's
+R:polka
+M:2/4
+K:Gmajor
+|:B/c/|d/c/B/d/ g>f|eA AA/B/|c/B/A/c/ fe/e/|ed/d/ BB/c/|
+d/c/B g>f|eA A>G|F/G/A/B/ c/d/e/f/|gg/g/ g:|
+K: DMaj
+|:f/g/|af/g/ af/g/|a/g/f e2|ea g/f/e|d/c/d/e/ f/^e/f/g/|
+af/g/ af/g/|a/g/f eA|ea g/f/e/c/|d2 d:|
+
+X:51239
+T:Walter Bulwer's
+R:polka
+M:2/4
+K:Gmajor
+|:d/c/B/d/ g>f|eA A>B|c/B/c/d/ f>e|dB B>c|
+d/c/B/d/ g>f|eA A>G|F/G/A/B/ c/d/e/f/|gg gz:|
+[K:D]af/g/ af/g/|a/g/f/g/ e2|ea g/f/e|d/c/d/e/ f2|
+af/g/ af/g/|a/g/f/g/ e2|ea a/g/f/e/|d2 d2:|
+
+X:38497
+T:You Broke My Cup And My Saucer
+R:polka
+M:2/4
+K:Gmajor
+|:B2 B/c/B/A/|GA B>c|BA D2|BD GA|
+B2 B/c/B/A/|GA Bd|eg fd|e2 e/f/e/d/:|
+|:Bd ef|gb/g/ fe|fd de|fd B/c/B/A/|
+Bd ef|gb/g/ fe|fa gf|e2 e/f/e/d/:|
+
+X:20358
+T:John Clifford's
+R:polka
+M:2/4
+K:Gmajor
+|:d>c df|B3 B|c/B/A/B/ ce|A3 A|
+B/c/d ef|g3 f/g/|1 fe fd|a3:|2 fe ac|d3||
+|:dA/d/ f/e/d/B/|Af fe/f/|Be e^d/e/|Ad dA|
+dc/d/ f/e/d/B/|Af fe/f/|Be ec|d3:|
+G>F GB|E2 E2|F/E/D/E/ FA|D2 D2|
+E/F/G AB|c2 c2|1 BA BG|d2 d:|2 BA dF|G3||
+
+X:10602
+T:Mimi And The New Generation
+C:Eoin Duignan
+R:polka
+M:2/4
+K:Edorian
+|:E/F/G/A/ Be|df B2|g>f ef|B2 B2|
+b>a fe|(3fga Be|dB AF|1 E2 B2:|2 E2 E2||
+|:b>a fe|(3fga B2|b>a fe|a2 a2|
+b>a fe|(3fga Be|dB AF|1 E2 E2:|2 E2 B2||
+
+X:10764
+T:Polka De Gustave Ythier
+R:polka
+M:2/4
+K:Dmixolydian
+|:ag ag|e/f/g/f/ e/c/e/g/|ag ag|1 e/f/g/f/ e2:|2 e/f/g/f/ e>g||
+fd c>d|e/f/e/d/ c/d/e/g/|fd c>d|1 e/f/e/c/ d>g:|2 e/f/e/c/ d2||
+
+X:11552
+T:Pict's Tune, The
+R:polka
+M:2/4
+K:Aminor
+z d2 c|B2 B3/2A/|B2 d3/2B/|E4|{c}B2 d3/2B/|B4|{c}B3/2c/ d3/2B/|A4|
+{c}B2 d3/2c/|B4|{A}B2 d3/2B/|E4|{c}B2 d3/2c/|B4|{A}B3/2c/ d3/2B/|A3 c|
+BG G2|g2 ed|g2 ed|g2 ed|B2 G2|fg af|ge dB|A3 c|
+BG G2|g2 dd|g2 dd|g2 ed|B2 G2|fg af|ge dB|A3 c|
+
+X:11978
+T:Bridgie Con Matt's
+R:polka
+M:2/4
+K:Gmajor
+|:GB BA/c/|BG G/F/G/A/|GB B/c/d/B/|AD FD/F/|
+GB BA/c/|BG GF/G/|A>G A/B/c/B/|AD FA:|
+Be ef/e/|d/e/f/a/ g2|Be ed/B/|AD FA|
+Be ef/e/|d/e/f/a/ g2|gg/e/ dd/B/|AD FA:|
+
+X:20817
+T:Coming From The Races
+R:polka
+M:2/4
+K:Dmajor
+DE|:F2 F2|AF ED|E2 EF|ED DE|
+F2 F2|AF ED|E2 D2|1 D2 DE:|2 D2 dc|
+|:B2 Bc|BA FG|AB AF|AF dc|
+B2 Bc|BA FA|B2 A2|1 A2 dc:|2 A2||
+
+X:21546
+T:Whistler, The
+R:polka
+M:2/4
+K:Gmajor
+|:Bc|dd/B/ GB|dd/B/ Gd|gf/g/ ag|
+[1 A2 AB|cc/A/ FA|cc/A/ FA|dc/d/ ed|B2:|
+[2 e2 eg|aa ag|ff fe|dc/d/ ef|g2||
+|:dg|b2 bg/e/|d2 dB/d/|gf/g/ ag|e2 ea|
+[1 c'2 c'a/g/|f2 fe|dc/d/ ed|B2:|
+[2 aa ag|ff fe|dc/d/ ef|g2||
+
+X:23174
+T:Hugo's
+C:James Keane
+R:polka
+M:2/4
+K:Amajor
+|:E>F AE|cA ec|E>F AE|cA B2|
+E>F AE|cA ec|f/e/a/f/ ec|BA A2:|
+a>e fe|ce fe|a>e fe|cA BA|
+a>e fe|ce fe|f/e/a/f/ ec|BA A2:|
+
+X:23793
+T:Cotillion Des Marionettes
+R:polka
+M:2/4
+K:Gmajor
+|:B/A/B/c/|Bd dc/B/|AG B/A/B/c/|Bd dc/B/|A2:|
+|:B/A/B/c/|Bd GF/E/|D2 GF/E/|DG A/B/c/A/|BG B/A/B/c/|
+Bd GF/E/|D2 dB|e/d/c/B/ AG|G2:|
+
+X:23812
+T:Wee Man At The Loom, The
+R:polka
+M:2/4
+K:Amixolydian
+|:B|A<e A<f|ec A<f|A<a A>B|cB BA|
+A<e A<f|ec A<f|ea e/f/e/d/|cA A/A/:|
+|:c/d/|ef f/e/d/c/|dB Bd|ce d/c/B/A/|GB e>d|
+ce d/c/B/A/|df a>e|f>d Bc|cA A/A/:|
+
+X:55691
+T:Last Chance, The
+R:polka
+M:2/4
+K:Adorian
+|:A>B cd|ea e>d|cA AB/c/|dB G>B|
+A>B cd|ea e>d|cA BG|1 A2 AE:|2 A2 A2||
+ea e>d|ea e>d|cA AB/c/|dB G2|
+ea e e/d/|ea e>d|cA BG|A2 A2|
+ea e>d|ea e>d|cA AB/c/|dB GB|
+A>B cd|ea e>d|cA BG|A2 AE||
+
+X:28465
+T:Soldiers Of France
+R:polka
+M:2/4
+K:Dmajor
+|:(A^G|A2)D2 F2ED|F2A2 Bcd2|A2dc d2B2|ABAF E2(A^G|
+A2)D2 F2ED|F2A2 Bcd2|A2dc dBAG|F2D2 D2:|
+|:FE|DFAF DFAF|DFAF B2A2|DFAF DFAF|BAFD E2FE|
+DFAF DFAF|DFAF B2A2|dcdB ABAG|F2D2 D2:|
+
+X:29092
+T:Danny McNiff's
+R:polka
+M:2/4
+K:Dmajor
+|:FA A/B/A/F/|GB BA/G/|FA Ad|g/f/e/d/ c/B/A/G/|
+FA A/B/A/F/|GB B>c|dA A/B/A/G/|FD D2:|
+|:fd fd|f/e/f/g/ ad|cA eB|cd gg/e/|
+fd fd|f/e/f/g/ ad|ca a/b/a/g/|fd d2:|
+
+X:29834
+T:O'Donnell's Return
+R:polka
+M:2/4
+K:Amixolydian
+|:dB|A2 e2 dBAB|G2 GG g2 fg|a2 gf e2 dB|G2 A2 BGdB|
+A2 e2 dB AB|G2 GG g2 fg|a2 gf e2 dB|A4 A2:|
+|:(3Bcd|e2 a2 agag|edef g2 fg|a2 gf e2 dB|G2 A2 BG (3Bcd|
+e2 a2 agag|edef g2 fg|a2 gf e2 dB|A4 A2:|
+
+X:30038
+T:Beth Yw'r Hâf I Mi?
+R:polka
+M:2/4
+K:Edorian
+|:EB BA|B2 AG|FG AB|GF E2|
+EB BA|B2 AG|FG AF|E2 E2:|
+|:GF EG|FE F2|GF EG|FE F2|
+EB BA|B2 AG|FG AB|GF E2:|
+|:GF EG|AG FE|GA BB|AG AB|
+GF EG|AG FE|GA BB|AG A2:|
+GA BB|AG AB|GF EB|AG FE||
+
+X:30755
+T:Martin Kirwan's
+C:Lucy Farr
+R:polka
+M:2/4
+K:Gmajor
+D|:G>A B/A/B/c/|dg d>c|BG GA/B/|cA Ad|
+G>A B/A/B/c/|dg d>c|Bd A/B/B/A/|1 G3D:|2 G3 B/d/||
+|:gd d/e/d/B/|ce d>c|BG GA/B/|cA Ad|
+gd d/e/d/B/|ce d>c|Bd A/B/B/A/|1 G3 B/d/:|2 G3D||
+
+X:38070
+T:Gavottes Des Montagnes
+R:polka
+M:2/4
+K:Aminor
+AB cd|ef {ef}ed|cA cB|A2 A2-|
+AB cd|ef {ef}ed|cA cB|A2 A2||
+|:AB cd|ef g2|f/e/d fe|c2 c2|
+AB cd|ef {ef}ed|cA cB|A2 A2:|
+
+X:42662
+T:Gavottes Des Montagnes
+R:polka
+M:2/4
+K:Eminor
+EFGA Bc (3B/c/B/ A|GEGF E2E2|EFGA Bc (3B/c/B/ A|GEGF E2E2||
+|:EFGA Bcd2|c/B/A cB G2G2|EFGA Bc (3B/c/B/ A|GEGF E2E2:|
+B,EEG GEG2|GEDF E2E2|B,EEG GEG2|GEDF E2E2||
+|:B,EEG GEG2|EGB2 BAB2|Bddc Bc B/c/B|A2GB BB A/B/A|G2EA AA G/A/G|EEDF E2E2:|
+B2AB GFE2|FGED E2E2|B2AB GFE2|FGED E2E2||
+B2AB GF EF/G/|ABcd BAB2|B2AB GFEF|GAFD E2E2|
+B2AB GF EF/G/|ABce dcB2|A/B/A GA FEDE|FGED E2E2||
+
+X:32657
+T:A Bucket Full
+C:Lori Watson
+R:polka
+M:2/4
+K:Dmajor
+|:A|F/E/D FA|Bc d2|fa ge|cA GE|F/E/D FA|Bc d2-|df ec|d2 d:|
+e|fa g>e|fa ge|fa ge|cA GE|FA G>E|FA GE|F/E/D FA|Bc d:|
+A|B/c/d fe|B/c/d af|d2 fa|ge cA|B/c/d fe|B/c/d af|df ec|d2 dA|
+B/c/d fe|B/c/d af|d2 fa|ge cA|F/E/D FA|Bc d2-|df ec|d2 d:|
+
+X:33109
+T:Halling
+R:polka
+M:2/4
+K:Amajor
+cdef|eced|B2 ed|c2 A2|cdef|eced|{d}B2 BG|A4|
+cdef|eced|B2 ed|c2 A2|cdef|eced|{d}B2 BG|A4||
+AB/c/ d/e/f/g/|a2 fa|g2 bg|e2 ge|AB/c/ d/e/f/g/|
+afba|gef^d|e4|AB/c/ d/e/f/g/|a2 fa|g2 bg|e2 ge|
+AB/c/ d/e/f/g/|a2 fa|g2 bg|e2 ge|AB/c/ d/e/f/g/|
+afba|gef^d|e4||
+
+X:33833
+T:Iitin Tiltu Polkka
+R:polka
+M:2/4
+K:Aminor
+|:"Am"ea a/g/f/e/|"Dm"fd d/^c/d/f/|"E"ee/f/ e/d/c/B/|"Am"cA A/B/c/d/|
+"Am"ea a/g/f/e/|"Dm"fd d/^c/d/f/|"E"ee/f/ e/d/c/B/|"Am"cA A2:|
+|:"Am"cc/c/ cB/c/|"Dm"dd/d/ dc/d/|"E"ee/f/ e/d/c/B/|"Am"cA A2|
+"Am"cc/c/ cB/c/|"Dm"dd/d/ dc/d/|"E"ee/f/ e/d/c/B/|"Am"cA A2:|
+|:"Am"cA/c/ ec|"E"BE/E/ E/E/E/E/|E^G Bd|"Am"c/B/A A2|
+"Am"cA/c/ ec|"E"BE/E/ E/E/E/E/|E^G Bd|"Am"c/B/A A2:|
+
+X:34552
+T:Alborada D'Amandi
+R:polka
+M:2/4
+K:Gmajor
+|:B/c/B/A/ Bc|BG GG/A/|B/c/B/A/ Bc|BG G/A/B/c/|
+d/e/d/B/ de|dB de/f/|gf/e/ dc|BA A/B/c/d/|
+g/f/e/d/ BF|AG B/A/B/c/|ee/f/ gf|ed c/B/A/B/|
+cc/d/ ed|cB G/A/B/c/|e/c/A/c/ gf|ed g/f/e/d/|
+Bd/c/ Ad|Gg g/f/e/d/|Bd/c/ Ad/A/|1 G2 B,/D/G/A/:|2 G4||
+
+X:35049
+T:Oriental, The
+R:polka
+M:2/4
+K:Gdorian
+|:B>A AG|B>A AG|AG/A/ BA|GE ED|
+B>A AG|B>A AG|AG/A/ BA|G2 G2:|
+K: Gmaj
+|:B2 BA|GE ED|EA AG/A/|BA AG/A/|
+B2 BA|GE ED|EA AB/A/|G2 G2:|
+
+X:40170
+T:Rockaway Beach
+C:John Whelan
+R:polka
+M:2/4
+K:Dmajor
+|:D>F Ad|BAd2|Ad fa|ed B/c/d|D>F Ad|BAd2|BA dA|Bd FE:|
+|:FA df|e2df|e2dA|Bd BA|FA df|e2df|e2dA|1 Bd dA:|2 Bdd2||
+|:BA de|fd af|e2dB|e2dB|BA de|fd af|e2dA|Bdd2:|
+
+X:36156
+T:Hääpolska
+R:polka
+M:2/4
+K:Gmajor
+|:"G" G3B d2d2|"D" ABcA "G" G2G2|BABc d2B2|G3B d2d2|"D" ABcA "G" G2G2|
+BABc d2c2|"C" B2AB "D" c2Bc|"Am" e2dc "D" BAGF|A2F2 "G" G3D:|
+|:"G" G3B d2d2|cBAB "Am" cdcB|"D7" AGAB c2BA|
+"A7" G2FE "D" F2DF|1 A2d2 "A7" AGFE|"D" D2A2 D4:|2 A2d2 "A7" AGFE|"D" D2B2 "G"G4||
+
+X:38472
+T:Thadelo's
+R:polka
+M:2/4
+K:Amajor
+|:AG/A/ Bc/B/|AG/A/ f2|e/c/B e/c/B|c/B/A ec/B/|
+AG/A/ Bc/B/|AG/A/ f2|e/c/B e/c/B|1 c/B/A ec/B/:|2 c/B/A ec/e/||
+|:a>f e>f|ec BA|Bc e>f|ec BA|
+a>f e>f|ec BA|Bc e/f/e/c/|1 BA Ac/e/:|2 BA ec/B/||
+
+X:37666
+T:Tir Tairngiri
+C:Máire Breatnach
+R:polka
+M:2/4
+K:Amajor
+|:G|GA FC|EF AB|cB BA|Bc e2|
+GA FC|EF AB|cB BA|1 B3 c:|2 BA/B/ c2||
+z(f f)c|ef BA|cB AE|FB B2|
+z(f f)c|ef BA|cB AE|GA F2|
+z(f f)c|ef BA|cB AE|FB B2|
+af fe|fe cB|AF FE|F3||
+
+X:38523
+T:Candyfloss, The
+C:Chris Corbett
+R:polka
+M:2/4
+K:Dmajor
+|:AF Dd|cA GF/G/|AF DF|A/B/A/G/ FD|
+AF Dd|cA GF/G/|Ad ce|1 d2 dB:|2 d2 de||
+|:fd Be/f/|ge cd/e/|fd BG|Fe cA|
+fd Be/f/|ge cA|fd Bc|1 d2 de:|2 d2 dB||
+
+X:40039
+T:Railway, The
+C:Hirofumi Nakamura
+R:polka
+M:2/4
+K:Gmajor
+|:E2 DE|GG- GA|Bc de/d/|BG ED|
+E2 DE|GG- GA|Bc de/d/|1 BG GF:|2 BG GA/B/||
+|:cd f>a|gB Bc|dF GA|Bc d>B|
+cd f>a|gB Bc|dF GA|1 BG GA/B/:|2 BG GF||
+
+X:40467
+T:Painter's
+R:polka
+M:2/4
+K:Cmajor
+|:GG AB|cE E2|FD DC/D/|EG G2|
+GG AB|cE E2|FD DC/D/|EC C2:|
+|:EE FA|GE E2|FD DC/D/|EC C2|
+EE FA|GE E2|FD DC/D/|EC C2:|
+
+X:40486
+T:Blue Fiddle
+C:Steve Cooney
+R:polka
+M:2/4
+K:Ddorian
+|:A,>DD EFD|A, D/E/F AGF|G>Ec EGA|G>EC EDC|
+A,>DD EFD|A, D/E/F AGF|G>Ec EDC|D2D4:|
+|:d3 edc|dD DE F/G/A|d3 fed|eA AG A/B/c|d3 cBc|
+AD DE F/G/A|A>cc AFA|1 G>cc GA/B/c:|2 G>cc GEC||
+
+X:42004
+T:La Belle S'est Endormie
+R:polka
+M:2/4
+K:Ddorian
+|:AD- DA D2 A2|D4 EFGA|FAcB A2 G2|A4 D2 G2|
+AD- DA D2 A2|D4 EFGA|FAcB A2 G2|1 E8:|2 A8||
+|:A3G F2 D2|A2 G2 F2 DA|T_A3F D2 =A2|T_A3G F2 D2|
+A3G F2 D2|A2 G2 F2 DA|GFGA G2 F2|E8:|
+
+X:46662
+T:Cyril Carroll's
+R:polka
+M:2/4
+K:Dmajor
+|:DF AB/c/|dB AF|GB DF|ED FE|
+DF AB/c/|dB AF|GB AD|EF D2:|
+|:df ec|dB AF|GB DF|ED FA|
+df ec|dB AF|GB AD|EF D2:|
+
+X:46706
+T:Bald Headed Student
+R:polka
+M:2/4
+K:Dminor
+|:dd/c/ AA/c/|d/c/A/G/ A>G|FD D/E/F|GA A>c|
+dd/c/ AA/c/|d/c/A/G/ A>G|F/E/D/F/ E/D/C/E/|1 D2 DA/c/:|2 D2 D2||
+|:D/E/F EA|GB A>G|FG/A/ FE/D/|EF DC|
+D/E/F E/F/G|F/G/A G/A/B|AG/F/ EC|D2 D2:|
+
+X:51040
+T:Buffalo Gals
+R:polka
+M:2/4
+K:Gmajor
+|: D|"G"GA Bc|ed B/B/B|"Am"dc "D"A/A/A|"G"cB GE|
+"G"GA Bc|ed Bg|"Am"fd "D"cA|"G"GB G:|
+|:D|"G"B/B/B cB/c/|ed/c/ BB|"Am"dc/B/ "D"AA|"G"c(B/A/) GD|
+"G"B/B/B c/B/c|ed/c/ (Bg)|"Am"fd/d/ "D"cA/A/|"G"GB G:|
+
+X:52127
+T:Banker Tune
+R:polka
+M:2/4
+K:Dmajor
+M:2/4 
+L: 1/8
+|:LAd dB | LBA de | Lfd ff | LAB BA | LBf BA | LdB BA | 
+Lde fd |1 [M:3/4] Lf2 f2 ed |[M:2/4] LB2 B2 :|2 [M:3/4] Lf2 f2 ed | LB2 Be fa ||
+|: [M:3/4] Lb2 ba fe | Lf2 fe de |[M:2/4]Lfe fa | 
+[M:3/4]Lb2 ba fe | Lf>e dB BA |1 LB2 Be fa :|2 [M:2/4] LB2 B2 ||
+
+X:53793
+T:For Mikey
+C:Méabh Ní Bheaglaoich, Owen Spafford
+R:polka
+M:2/4
+K:Dmajor
+|:"D"d>c BA|BA FD|"A"ED/E/ FE|"D"DE FA|
+"D"Dd BA|BA FD|"A"EG FE|"D"D2 D2:|
+"A"E2 E2|"D"FD FA|"A"E2 ED/E/|"D"FD FA|
+"D"Dd BA|BA FD|"A"EG FE|"D"DE F2|
+"G"(G2 G)B|"D/F#"A>G FD|"A"E2 FE|"D"DE FA|
+"D"dc BA|BA FD|"A"EG FE|"D"D2 D2||
+
+X:55155
+T:Triangle
+R:polka
+M:2/4
+K:Gmajor
+|: G(g/f/) e2| (dG) B2 | B2 (AB) | AB (A/F/)D|
+G(g/f/) e2| (dG) B2 | c/c/c d/d/d | f/f/f gz :|
+|:g/g/g f/f/f | e/e/e dB| c/c/c B/B/B | A/B/A/G/ FD|
+g/g/g f/f/f | e/e/e dB| d2 (b>a) | (g/f/)e/f/ g2 :|
+
+X:56043
+T:Cabbage Face Dad
+R:polka
+M:2/4
+K:Amajor
+|: cA B2 | BA GE | FA ce | dA d2 |
+[1 fe dA | Be e2 | fe dA | GA G2 :|
+[2 ag ed | de ed | Ac ed | cA B2 ||
+|:dA d2 | fA d2 | de Ad | cA B2 |
+dA d2 | fA d2 |FA de | cA B2 :|

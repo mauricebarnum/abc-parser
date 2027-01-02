@@ -1,0 +1,15 @@
+FILE the_session/slip_jig.abc
+OUTPUT present
+ERROR InvalidMusic 9450..9451 "found ' ' expected ''', ',', note length, note, rest, or ']' while parsing note while parsing chord"
+ERROR InvalidMusic 9455..9456 "found ']' expected ' ', '\t', bar line, or music element"
+ERROR InvalidMusic 9456..9457 "found '6' expected bar line, or music element"
+WARNING FixableSyntax 771..776 "earlier M: field is overridden by a later definition and will be removed by --fix"
+WARNING InvalidFieldOrder 777..785 "K: key field should be the last information field in a tune header"
+WARNING InvalidFieldOrder 786..791 "M: field should appear before K: field in the recommended tune-header order"
+WARNING FixableSyntax 4793..4798 "earlier M: field is overridden by a later definition and will be removed by --fix"
+WARNING InvalidFieldOrder 4799..4807 "K: key field should be the last information field in a tune header"
+WARNING InvalidFieldOrder 4808..4813 "M: field should appear before K: field in the recommended tune-header order"
+WARNING FixableSyntax 7651..7656 "earlier M: field is overridden by a later definition and will be removed by --fix"
+WARNING InvalidFieldOrder 7657..7665 "K: key field should be the last information field in a tune header"
+WARNING InvalidFieldOrder 7666..7671 "M: field should appear before K: field in the recommended tune-header order"
+WARNING InvalidMusic 8837..8839 "bar duration is 1 beat, expected 9 beats under the effective meter"
