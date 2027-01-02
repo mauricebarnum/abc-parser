@@ -622,12 +622,18 @@ where
     I: ValueInput<'src, Token = char>,
     I::Span: Clone,
 {
+    let line_end = one_of("\r\n").rewind().ignored().or(end());
     let fallback = any()
         .filter(char::is_ascii_alphabetic)
         .then_ignore(just(':'))
         .then(remaining_text())
+        .then_ignore(trailing_comment())
+        .then_ignore(line_end)
         .map(|(key, value)| field(key, FieldValue::Unparsed(value)));
-    field_parser().recover_with(via_parser(fallback))
+    field_parser()
+        .then_ignore(trailing_comment())
+        .then_ignore(line_end)
+        .recover_with(via_parser(fallback))
 }
 
 /// Parses inline structured fields whose values terminate at a closing bracket.

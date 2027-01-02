@@ -144,9 +144,7 @@ where
         directive_text_line_parser(),
         comment_line(),
         field_continuation(),
-        recovering_field_parser()
-            .then_ignore(trailing_comment())
-            .map(Line::Field),
+        recovering_field_parser().map(Line::Field),
         music_line_parser::<I>()
             .then_ignore(trailing_comment())
             .map(Line::Music),
@@ -168,9 +166,7 @@ where
         directive,
         comment_line(),
         field_continuation(),
-        recovering_field_parser()
-            .then_ignore(trailing_comment())
-            .map(Line::Field),
+        recovering_field_parser().map(Line::Field),
         music_line_parser::<I>()
             .then_ignore(trailing_comment())
             .map(Line::Music),
@@ -191,9 +187,7 @@ where
         directive_text_line_parser(),
         comment_line(),
         field_continuation(),
-        recovering_field_parser()
-            .then_ignore(trailing_comment())
-            .map(Line::Field),
+        recovering_field_parser().map(Line::Field),
         line_character()
             .repeated()
             .at_least(1)

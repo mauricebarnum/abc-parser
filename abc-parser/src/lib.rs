@@ -961,6 +961,72 @@ mod tests {
     }
 
     #[test]
+    fn structured_fields_with_trailing_tokens_recover_to_unparsed_field_lines() {
+        let cases = [
+            ("M:2/4|A2:|", 'M', "2/4|A2:|"),
+            ("M:4/4\"D\"(AF)", 'M', "4/4\"D\"(AF)"),
+            ("M: 5/4 6/4", 'M', "5/4 6/4"),
+            ("P:B\\&B", 'P', "B\\&B"),
+            ("P:ri-", 'P', "ri-"),
+            ("K:Bb, F", 'K', "Bb, F"),
+            ("K:Amin|", 'K', "Amin|"),
+            ("V:2 clef = bass", 'V', "2 clef = bass"),
+        ];
+        for (bad_line, expected_key, expected_raw) in cases {
+            let source =
+                format!("X:1\nT:Recovery\n{bad_line}\nK:C\nCDEF |\n\nX:2\nT:Next\nK:G\nGABc |\n");
+            let report = parse_with_options(source.as_str(), ParserOptions::new().strict(true));
+            let doc = report.output.as_ref().unwrap_or_else(|| {
+                panic!("failed to recover on {bad_line:?}: {:?}", report.errors)
+            });
+            assert!(
+                !report.errors.is_empty(),
+                "expected error for malformed line {bad_line:?}"
+            );
+            assert_eq!(
+                doc.tunes().count(),
+                2,
+                "both tunes must be retained for {bad_line:?}"
+            );
+            let owned = doc.clone().into_owned(source.as_str()).unwrap();
+            let first_tune = owned.tunes().next().unwrap();
+            assert!(
+                first_tune.lines.iter().any(|line| {
+                    matches!(
+                        &line.value,
+                        Line::Field(Field {
+                            key,
+                            value: FieldValue::Unparsed(raw),
+                            ..
+                        }) if *key == expected_key && raw == expected_raw
+                    )
+                }),
+                "expected Unparsed({expected_raw:?}) on {expected_key}: in {first_tune:#?}"
+            );
+
+            let line_report = parse_line(bad_line);
+            assert!(
+                line_report.output.is_some(),
+                "parse_line must recover on {bad_line:?}"
+            );
+            assert!(
+                !line_report.errors.is_empty(),
+                "expected parse_line error on {bad_line:?}"
+            );
+        }
+
+        // End-of-line comments starting with `%%` after a field or music line are valid per §2.2.5.
+        let with_double_percent_comment =
+            "X:1\nT:Title %% trailing comment\nK:C %% key comment\nCDEF | %% music comment\n";
+        let comment_report = parse_with_options(
+            with_double_percent_comment,
+            ParserOptions::new().strict(true),
+        );
+        assert!(comment_report.is_valid(), "{:?}", comment_report.errors);
+        assert!(comment_report.output.is_some());
+    }
+
+    #[test]
     fn malformed_directives_report_expected_syntax() {
         let error = parse_directive("%%").unwrap_err();
         assert_eq!(error.kind, ErrorKind::InvalidDirective);
